@@ -165,6 +165,34 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
   .project-header{grid-template-columns:minmax(14rem,42%) minmax(0,58%);column-gap:2rem}
 }
 
+
+.project-keywords{margin:.65rem 0 0;color:var(--accent);font-size:.95rem;line-height:1.5;letter-spacing:0}
+.work-intro{margin:-.75rem 0 2rem;max-width:65ch;color:var(--muted)}
+.audio-maze-cover{height:280px;overflow:hidden}
+.project-cover.audio-maze-cover img,.project-cover.audio-maze-cover img.fit-contain{width:100%;height:280px;max-height:none;object-fit:cover;object-position:center 60%}
+.pipa-section{padding:3.5rem 0}
+.pipa-card{display:grid;grid-template-columns:minmax(13rem,15rem) minmax(0,1fr);gap:2rem;align-items:center;padding:2rem;border:1px solid var(--line);border-radius:1rem}
+.pipa-image{margin:0;overflow:hidden;border-radius:1rem}
+.pipa-image img{width:100%;height:20rem;object-fit:cover;object-position:center}
+.pipa-content h2{margin:0 0 1rem;color:#282d55;font-size:2.25rem}
+.pipa-kicker{margin:0 0 .5rem;color:var(--muted);font-size:1.15rem}
+.pipa-content>p:not(.pipa-kicker){margin:0 0 1rem;max-width:65ch}
+.audio-embed{padding:1rem;border:1px solid var(--line);border-radius:.75rem}
+.audio-embed>p:first-child{margin:0 0 .75rem}
+.audio-embed iframe{display:block;border:0}
+.audio-description{margin:.75rem 0;font-size:.95rem;color:var(--muted)}
+.accessibility-wrap{max-width:var(--max);margin:0 auto 1.5rem;padding:0 clamp(1rem,4vw,3rem)}
+.accessibility-statement{border-bottom:1px solid var(--line);padding-bottom:1.25rem}
+.accessibility-statement summary{display:inline-block;color:var(--accent);font-weight:700;cursor:pointer}
+.accessibility-statement p{max-width:75ch}
+@media(max-width:800px){
+ .audio-maze-cover{height:min(70vw,280px)}
+ .project-cover.audio-maze-cover img,.project-cover.audio-maze-cover img.fit-contain{height:min(70vw,280px)}
+ .pipa-card{grid-template-columns:1fr;padding:1.25rem}
+ .pipa-image{width:min(100%,20rem)}
+ .pipa-image img{height:auto;max-height:22rem;object-fit:cover}
+}
+
 </style>
 <!-- deployment refresh -->
 </head>
@@ -220,17 +248,38 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
     </div>
   </section>
 
+
+  <section class="section pipa-section" aria-labelledby="pipa-heading">
+    <div class="pipa-card">
+      <figure class="pipa-image">
+        <img src="Pipa.JPG" alt="Close view of Yixuan Jin's hand playing the pipa, with fingers pressing the raised frets and strings.">
+      </figure>
+      <div class="pipa-content">
+        <p class="pipa-kicker">Beyond research</p>
+        <h2 id="pipa-heading">Pipa</h2>
+        <p>I have played the pipa for over fifteen years. My musical practice continues to shape how I think about sound, touch, and interaction.</p>
+        <div class="audio-embed">
+          <p><strong>The Heroic Little Sisters on the Grassland</strong><br><span>Performed by Yixuan Jin · Pipa solo · Duration shown in player</span></p>
+          <iframe title="SoundCloud audio player for The Heroic Little Sisters on the Grassland, performed by Yixuan Jin" width="100%" height="166" scrolling="no" frameborder="0" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fyixuan-jin-889907200%2Fthe-heroic-little-sisters-on-the-grassland-pipa-concerto&color=%23494c80&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
+          <p class="audio-description">A virtuosic pipa performance combining rapid plucking, tremolo, articulated attacks, and contrasting lyrical passages. The bright, percussive timbre and changing textures evoke movement, tension, and resilience.</p>
+          <a href="https://soundcloud.com/yixuan-jin-889907200/the-heroic-little-sisters-on-the-grassland-pipa-concerto">Listen on SoundCloud<span class="sr-only"> — The Heroic Little Sisters on the Grassland, pipa solo by Yixuan Jin</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="work" aria-labelledby="work-heading">
     <p class="eyebrow">2024–2026 · 7 projects</p>
-    <h2 id="work-heading">Selected work</h2>
-    <nav class="project-index" aria-label="Selected work index">
-      <a href="#tamie-project"><span class="project-index-number">01</span><span><strong>TAMIE</strong><span>Accessible musical instruments</span></span></a>
-      <a href="#audio-maze-project"><span class="project-index-number">02</span><span><strong>Audio Maze</strong><span>Accessible game design</span></span></a>
-      <a href="#moodlog-project"><span class="project-index-number">03</span><span><strong>Moodlog</strong><span>Interactive audiovisual performance</span></span></a>
-      <a href="#echoes-project"><span class="project-index-number">04</span><span><strong>Echoes of Nature’s Heritage</strong><span>Digital musical instrument</span></span></a>
-      <a href="#echostrike-project"><span class="project-index-number">05</span><span><strong>EchoStrike</strong><span>Spatial audio game</span></span></a>
-      <a href="#vibrasling-project"><span class="project-index-number">06</span><span><strong>Vibrasling</strong><span>Virtual musical instrument</span></span></a>
-      <a href="#dew-project"><span class="project-index-number">07</span><span><strong>The Dew Waker</strong><span>Audiovisual composition</span></span></a>
+    <h2 id="work-heading">Selected Work</h2>
+    <p class="work-intro">Exploring accessibility, human-computer interaction, and music technology.</p>
+    <nav class="project-index" aria-label="Selected Work index">
+      <a href="#tamie-project"><span class="project-index-number">01</span><span><strong>TAMIE</strong><span>Accessibility · Co-design · Tangible interaction</span></span></a>
+      <a href="#audio-maze-project"><span class="project-index-number">02</span><span><strong>Audio Maze</strong><span>Nonvisual navigation · Spatial audio · Accessibility</span></span></a>
+      <a href="#moodlog-project"><span class="project-index-number">03</span><span><strong>Moodlog</strong><span>Accessible expression · Embodied interaction · Music</span></span></a>
+      <a href="#echostrike-project"><span class="project-index-number">04</span><span><strong>EchoStrike</strong><span>Nonvisual interaction · Motion capture · Spatial audio</span></span></a>
+      <a href="#echoes-project"><span class="project-index-number">05</span><span><strong>Echoes of Nature’s Heritage</strong><span>Musical interfaces · Embodied interaction · Performance</span></span></a>
+      <a href="#vibrasling-project"><span class="project-index-number">06</span><span><strong>Vibrasling</strong><span>Virtual reality · Multisensory interaction · Sound</span></span></a>
+      <a href="#dew-project"><span class="project-index-number">07</span><span><strong>The Dew Waker</strong><span>Computer music · Audiovisual composition</span></span></a>
     </nav>
 
     <div class="project-list">
@@ -240,6 +289,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           <div class="project-heading">
             <p class="project-meta">Accessible music · Tangible interaction · 2025–present</p>
             <h3 id="tamie-title">TAMIE / Trainable Accessible Musical Instruments</h3>
+            <p class="project-keywords">Accessibility · Co-design · Tangible interaction</p>
           </div>
           <figure class="project-cover">
             <img src="TAMIE%20Cover.svg" alt="Abstract TAMIE illustration showing a dotted pink gesture path transforming into a smooth sound wave.">
@@ -273,8 +323,9 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
         <div class="project-header">
           <div class="project-heading">
             <h3 id="audio-maze-title">Audio Maze</h3>
+            <p class="project-keywords">Nonvisual navigation · Spatial audio · Accessibility</p>
           </div>
-          <figure class="project-cover">
+          <figure class="project-cover audio-maze-cover">
             <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
           </figure>
           <div class="project-body">
@@ -306,12 +357,13 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           <div class="project-heading">
             <p class="project-meta">Interactive audiovisual dance performance · 2024</p>
             <h3 id="moodlog-title">Moodlog</h3>
+            <p class="project-keywords">Accessible expression · Embodied interaction · Music</p>
           </div>
           <figure class="project-cover">
             <img src="Moodlog%20Cover.JPG" alt="Performer standing before layered blue and purple projections during the Moodlog audiovisual performance.">
           </figure>
           <div class="project-body">
-            <p>Moodlog is an interactive audiovisual dance performance. Its interface, PrintWave, uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia.</p>
+            <p>Moodlog is an interactive audiovisual dance performance. Its interface, PrintWave, uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia. The work was presented at ICMC 2025.</p>
             <div class="project-links"><a href="https://youtu.be/vVib0MDfKUs">Video<span class="sr-only"> — Moodlog performance</span></a></div>
           </div>
         </div>
@@ -327,11 +379,33 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
         <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
+      <article class="project" id="echostrike-project" aria-labelledby="echostrike-title">
+        <div class="project-header">
+          <div class="project-heading">
+            <p class="project-meta">PAT/SI 515 Motion Capture for Interaction Design · 2026</p>
+            <h3 id="echostrike-title">EchoStrike: Spatial Audio Motion Game</h3>
+            <p class="project-keywords">Nonvisual interaction · Motion capture · Spatial audio</p>
+          </div>
+          <figure class="project-cover">
+            <img src="EchoStrike%20.png" alt="A player holds a marker-covered stick inside a Qualisys motion capture room while playing EchoStrike, surrounded by multiple loudspeakers that create spatial audio.">
+          </figure>
+          <div class="project-body">
+            <p>A group project created with Bruce Li and Jingle Chen. EchoStrike is an audio-only game using motion capture and spatial audio as its primary interface. Directional and distance cues communicate threats, hits, misses, defenses, and failures.</p>
+            <div class="project-links">
+              <a href="https://youtu.be/Fww3unasZ4U?si=suzvtCp42Mac88o7">Video<span class="sr-only"> — EchoStrike demonstration</span></a>
+              <a href="Report_EchoStrike.pdf">Report<span class="sr-only"> — EchoStrike PDF</span></a>
+            </div>
+          </div>
+        </div>
+        <a class="back-to-work" href="#work">Back to selected work</a>
+      </article>
+
       <article class="project" id="echoes-project" aria-labelledby="echoes-title">
         <div class="project-header">
           <div class="project-heading">
             <p class="project-meta">Interactive audiovisual performance · 2024–2025</p>
             <h3 id="echoes-title">Echoes of Nature’s Heritage</h3>
+            <p class="project-keywords">Musical interfaces · Embodied interaction · Performance</p>
           </div>
           <figure class="project-cover">
             <img src="https://img.youtube.com/vi/0yrE0bUkvy0/maxresdefault.jpg" alt="Echoes of Nature's Heritage performance with a performer surrounded by green projected patterns.">
@@ -353,31 +427,12 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
         <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
-      <article class="project" id="echostrike-project" aria-labelledby="echostrike-title">
-        <div class="project-header">
-          <div class="project-heading">
-            <p class="project-meta">PAT/SI 515 Motion Capture for Interaction Design · 2026</p>
-            <h3 id="echostrike-title">EchoStrike: Spatial Audio Motion Game</h3>
-          </div>
-          <figure class="project-cover">
-            <img src="EchoStrike%20.png" alt="A player holds a marker-covered stick inside a Qualisys motion capture room while playing EchoStrike, surrounded by multiple loudspeakers that create spatial audio.">
-          </figure>
-          <div class="project-body">
-            <p>A group project created with Bruce Li and Jingle Chen. EchoStrike is an audio-only game using motion capture and spatial audio as its primary interface. Directional and distance cues communicate threats, hits, misses, defenses, and failures.</p>
-            <div class="project-links">
-              <a href="https://youtu.be/Fww3unasZ4U?si=suzvtCp42Mac88o7">Video<span class="sr-only"> — EchoStrike demonstration</span></a>
-              <a href="Report_EchoStrike.pdf">Report<span class="sr-only"> — EchoStrike PDF</span></a>
-            </div>
-          </div>
-        </div>
-        <a class="back-to-work" href="#work">Back to selected work</a>
-      </article>
-
       <article class="project" id="vibrasling-project" aria-labelledby="vibrasling-title">
         <div class="project-header">
           <div class="project-heading">
             <p class="project-meta">PAT 543 Immersive Media · 2026</p>
             <h3 id="vibrasling-title">Vibrasling</h3>
+            <p class="project-keywords">Virtual reality · Multisensory interaction · Sound</p>
           </div>
           <figure class="project-cover">
             <img src="Vibrasling%20Cover.png" alt="Vibrasling virtual reality scene with a slingshot-shaped musical interface in an immersive environment.">
@@ -403,6 +458,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           <div class="project-heading">
             <p class="project-meta">Fixed media audiovisual composition · 2024</p>
             <h3 id="dew-title">The Dew Waker</h3>
+            <p class="project-keywords">Computer music · Audiovisual composition</p>
           </div>
           <figure class="project-cover">
             <img class="fit-contain" src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
@@ -448,6 +504,12 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 </main>
 
 <footer class="site-footer">
+  <div class="accessibility-wrap">
+    <details class="accessibility-statement">
+      <summary>Accessibility statement</summary>
+      <p>This website uses semantic headings and landmarks, keyboard-accessible navigation, visible focus indicators, descriptive link names, alternative text and long image descriptions, responsive layouts, reduced-motion support, and media that does not autoplay. If you encounter an accessibility barrier, please email <a href="mailto:jyixuan@umich.edu">jyixuan@umich.edu</a>.</p>
+    </details>
+  </div>
   <div class="footer-inner">
     <span>© 2026 Yixuan Jin</span>
     <a href="#top">Back to top</a>
