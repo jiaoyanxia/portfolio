@@ -29,11 +29,11 @@ h1{font-size:clamp(4rem,13vw,10rem);margin-bottom:1rem}
 h2{font-size:clamp(2.7rem,7vw,6rem);margin-bottom:2rem}
 h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .hero-intro{font-size:clamp(1.35rem,2.7vw,2.2rem);line-height:1.15;margin:0}
-.hero-links{display:flex;flex-direction:column;align-items:flex-start;gap:1rem;font-size:1.1rem;font-weight:700}
+.hero-portrait{margin:0;justify-self:end;width:min(100%,24rem)}
+.hero-portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center}
+.hero-portrait figcaption{margin-top:.75rem;font-family:"Courier New",monospace;font-size:.9rem}
 .section{padding:clamp(4rem,9vw,8rem) 0;border-bottom:1px solid var(--line)}
 .bio-grid{display:grid;grid-template-columns:minmax(12rem,.4fr) minmax(0,1fr);gap:clamp(2rem,7vw,7rem)}
-.bio-portrait{margin:0;max-width:24rem}
-.bio-portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center}
 .bio-copy{font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.28;margin:0}
 .hobbies{margin:2rem 0 0;font-family:"Courier New",monospace;font-weight:700}
 .work-intro{max-width:52rem;font-size:1.25rem}
@@ -74,7 +74,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
  body{font-size:1rem}
  h1{font-size:3.5rem}
  .primary-nav ul{display:grid;grid-template-columns:repeat(2,auto)}
- .hero-links,.contact-links{align-items:flex-start;flex-direction:column}
+ .contact-links{align-items:flex-start;flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(forced-colors:active){.project,.project-cover,.project-gallery,.project-gallery figure{border-color:CanvasText}}
@@ -104,20 +104,17 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
       <h1 id="page-title">Yixuan Jin</h1>
       <p class="hero-intro">I work across interactive sound, music technology, accessibility, and human-computer interaction.</p>
     </div>
-    <div class="hero-links" aria-label="Profile links">
-      <a href="#work">Explore selected work</a>
-      <a href="Yixuan%20Jin_UMich_CV.pdf?v=13d740b709eca11a93b305b99ca71e618a019dd9">Read Yixuan Jin's CV (PDF)</a>
-      <a href="https://www.linkedin.com/in/yixuan-jin-858b62308/">Visit Yixuan Jin on LinkedIn</a>
-    </div>
+    <figure class="hero-portrait">
+      <img src="IMG_4102%203.JPG" alt="Yixuan Jin in profile, speaking into a microphone during an installation performance." aria-describedby="hero-portrait-description">
+      <figcaption>Yixuan Jin with an earlier interactive installation.</figcaption>
+      <p class="sr-only" id="hero-portrait-description">Yixuan Jin is shown from the side, facing and speaking closely into a microphone. The photograph documents one of her earlier installation works, in which her voice and physical presence formed part of the interaction between the performer, the sensing system, and the resulting audiovisual experience.</p>
+    </figure>
   </section>
 
   <section class="section" id="bio" aria-labelledby="bio-heading">
     <div class="bio-grid">
       <div>
         <h2 id="bio-heading">Bio</h2>
-        <figure class="bio-portrait">
-          <img src="IMG_4102%203.JPG" alt="Portrait of Yixuan Jin.">
-        </figure>
       </div>
       <div>
         <p class="bio-copy"><strong>Yixuan Jin</strong> is a second-year master's student in Media Arts at the University of Michigan, where she also works as a graduate student research assistant. Her research interests include interactive music, accessible musical instruments, and tangible interaction. Her creative work has been presented at NIME 2025, ICMC 2024 and 2025, MUSICACOUSTICA 2024, and NYCEMF 2024.</p>
