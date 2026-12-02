@@ -35,10 +35,14 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 .hero-portrait{grid-area:portrait;margin:0;justify-self:start;align-self:center;width:100%;height:auto;overflow:hidden;border-bottom:4px solid var(--accent)}
 .hero-portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center}
 .section{padding:clamp(4rem,9vw,8rem) 0;border-bottom:1px solid var(--line)}
-.bio-grid{display:grid;grid-template-columns:minmax(12rem,.4fr) minmax(0,1fr);gap:clamp(2rem,7vw,7rem)}
-.bio-copy{max-width:65ch;font-size:1.125rem;line-height:1.65;margin:0}
-.bio-copy p{margin:0 0 1rem}
-.presentation-list{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;padding:0;margin:.5rem 0 1.5rem;font-family:"Courier New",monospace;font-size:.95rem;font-weight:700}
+.about-card{padding:clamp(1.5rem,4vw,2.5rem);border:1px solid var(--line);border-radius:1rem}
+.about-card h2{margin-bottom:2rem}
+.about-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(18rem,.8fr);gap:clamp(2rem,7vw,6rem)}
+.about-intro{max-width:38rem;font-size:1.125rem;line-height:1.65}
+.about-intro p{margin:0 0 1rem}
+.about-presentations h3{font-size:1.5rem;letter-spacing:-.02em;margin-bottom:1rem}
+.presentation-list{display:grid;gap:.75rem;list-style:none;padding:0;margin:0;font-size:1.05rem;color:var(--muted)}
+.about-card .hobbies{margin:2rem 0 0;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted)}
 .hobbies{margin:2rem 0 0;font-family:"Courier New",monospace;font-weight:700}
 .work-intro{max-width:65ch;font-size:1.125rem}
 .project-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);margin:2rem 0 5rem}
@@ -50,11 +54,14 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 .project-index span:last-child span{display:block;color:var(--muted);font-size:.9rem}
 .project-list{display:grid;gap:clamp(4rem,8vw,6rem);margin-top:0}
 .project{padding-bottom:clamp(4rem,8vw,6rem);border-bottom:1px solid var(--line);background:transparent;scroll-margin-top:2rem}
-.project-header{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(18rem,.9fr);gap:clamp(2rem,4vw,3rem);align-items:center}
+.project-header{display:grid;grid-template-columns:1fr;gap:1.5rem}
+.project-heading{max-width:65rem}
+.project-heading .project-meta{margin:0 0 .6rem}
+.project-heading h3{margin-bottom:0}
 .project-cover{margin:0;background:transparent}
 .project-cover img,.project-cover img.fit-contain{width:100%;height:auto;min-height:0;object-fit:contain;background:transparent}
-.project-summary{padding:0;display:flex;flex-direction:column;justify-content:center}
-.project-summary>p:not(.project-meta){max-width:65ch;font-size:1.0625rem;line-height:1.65}
+.project-body{max-width:65ch}
+.project-body>p:not(.project-meta){font-size:1.0625rem;line-height:1.65}
 .contribution{max-width:65ch;padding-left:1rem;border-left:3px solid var(--accent)}
 .contribution strong{display:block;margin-bottom:.25rem}
 .project-links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
@@ -80,7 +87,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 @media(max-width:800px){
  .header-inner{align-items:flex-start;flex-direction:column;gap:1rem}
  .primary-nav ul{gap:1rem}
- .hero,.bio-grid,.project-header,.contact{grid-template-columns:1fr}
+ .hero,.about-columns,.project-header,.contact{grid-template-columns:1fr}
  .hero{grid-template-areas:"copy" "portrait";padding:2rem 1.25rem;gap:2rem}
  .hero h1{font-size:clamp(3.5rem,16vw,5rem);white-space:normal}
  .hero-portrait{width:min(100%,24rem);height:auto}
@@ -132,22 +139,24 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
   </section>
 
   <section class="section" id="bio" aria-labelledby="bio-heading">
-    <div class="bio-grid">
-      <div>
-        <h2 id="bio-heading">About</h2>
+    <div class="about-card">
+      <h2 id="bio-heading">About</h2>
+      <div class="about-columns">
+        <div class="about-intro">
+          <p>I am a second-year master's student in Media Arts and a graduate student research assistant at the University of Michigan.</p>
+          <p>My research explores accessible musical instruments, interactive music, and tangible interaction.</p>
+        </div>
+        <div class="about-presentations">
+          <h3>Selected presentations</h3>
+          <ul class="presentation-list" aria-label="Selected presentations">
+            <li>NIME · 2025</li>
+            <li>ICMC · 2024, 2025</li>
+            <li>MUSICACOUSTICA · 2024</li>
+            <li>NYCEMF · 2024</li>
+          </ul>
+        </div>
       </div>
-      <div class="bio-copy">
-        <p>I am a second-year master's student in Media Arts and a graduate student research assistant at the University of Michigan.</p>
-        <p>My research explores accessible musical instruments, interactive music, and tangible interaction.</p>
-        <p><strong>Selected presentations</strong></p>
-        <ul class="presentation-list" aria-label="Selected presentations">
-          <li>NIME · 2025</li>
-          <li>ICMC · 2024, 2025</li>
-          <li>MUSICACOUSTICA · 2024</li>
-          <li>NYCEMF · 2024</li>
-        </ul>
-        <p class="hobbies">Outside the studio: tarot, crystals, hiking, and travel.</p>
-      </div>
+      <p class="hobbies">Outside the studio: tarot, crystals, hiking, and travel.</p>
     </div>
   </section>
 
@@ -165,21 +174,23 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
     </nav>
 
     <div class="project-list">
+      
       <article class="project" id="tamie-project" aria-labelledby="tamie-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <p class="project-meta">Accessible music · Tangible interaction · 2025–present</p>
             <h3 id="tamie-title">TAMIE / Trainable Accessible Musical Instruments</h3>
+          </div>
+          <figure class="project-cover">
+            <img src="TAMIE%20Cover.svg" alt="Abstract TAMIE illustration showing a dotted pink gesture path transforming into a smooth sound wave.">
+          </figure>
+          <div class="project-body">
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
             <p class="contribution"><strong>My contribution</strong>Co-design, tangible interaction, prototyping, and user research.</p>
             <div class="project-links">
               <a href="https://tamie-umich.github.io/">TAMIE Website</a>
             </div>
           </div>
-          <figure class="project-cover">
-            <img src="TAMIE%20Cover.svg" alt="Abstract TAMIE illustration showing a dotted pink gesture path transforming into a smooth sound wave.">
-          </figure>
-        
         </div>
         <details class="documentation">
           <summary>Project documentation (2 images)</summary>
@@ -199,9 +210,13 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 
       <article class="project" id="audio-maze-project" aria-labelledby="audio-maze-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <h3 id="audio-maze-title">Audio Maze</h3>
-
+          </div>
+          <figure class="project-cover">
+            <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
+          </figure>
+          <div class="project-body">
             <div class="project-subsection intro">
               <h4>Arduino Version</h4>
               <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
@@ -221,25 +236,22 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
               </div>
             </div>
           </div>
-          <figure class="project-cover">
-            <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
-          </figure>
-        
         </div>
       </article>
 
       <article class="project" id="moodlog-project" aria-labelledby="moodlog-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <p class="project-meta">Interactive audiovisual dance performance · 2024</p>
             <h3 id="moodlog-title">Moodlog</h3>
-            <p>Moodlog is an interactive audiovisual dance performance. Its interface, PrintWave, uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia.</p>
-            <div class="project-links"><a href="https://youtu.be/vVib0MDfKUs">Video<span class="sr-only"> — Moodlog performance</span></a></div>
           </div>
           <figure class="project-cover">
             <img src="Moodlog%20Cover.JPG" alt="Performer standing before layered blue and purple projections during the Moodlog audiovisual performance.">
           </figure>
-        
+          <div class="project-body">
+            <p>Moodlog is an interactive audiovisual dance performance. Its interface, PrintWave, uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia.</p>
+            <div class="project-links"><a href="https://youtu.be/vVib0MDfKUs">Video<span class="sr-only"> — Moodlog performance</span></a></div>
+          </div>
         </div>
         <details class="documentation">
           <summary>Project documentation (4 images)</summary>
@@ -254,16 +266,17 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 
       <article class="project" id="echoes-project" aria-labelledby="echoes-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <p class="project-meta">Interactive audiovisual performance · 2024–2025</p>
             <h3 id="echoes-title">Echoes of Nature’s Heritage</h3>
-            <p>An interactive audiovisual stage work inspired by orthodontic treatment and the relationship between natural growth, mechanical intervention, and ecological balance. ToothChain is the custom data-driven musical instrument built for the performance. The work was presented at NIME 2025 and MUSICACOUSTICA-HANGZHOU 2024.</p>
-            <div class="project-links"><a href="https://youtu.be/0yrE0bUkvy0">Video<span class="sr-only"> — Echoes of Nature’s Heritage performance</span></a></div>
           </div>
           <figure class="project-cover">
             <img src="https://img.youtube.com/vi/0yrE0bUkvy0/maxresdefault.jpg" alt="Echoes of Nature's Heritage performance with a performer surrounded by green projected patterns.">
           </figure>
-        
+          <div class="project-body">
+            <p>An interactive audiovisual stage work inspired by orthodontic treatment and the relationship between natural growth, mechanical intervention, and ecological balance. ToothChain is the custom data-driven musical instrument built for the performance. The work was presented at NIME 2025 and MUSICACOUSTICA-HANGZHOU 2024.</p>
+            <div class="project-links"><a href="https://youtu.be/0yrE0bUkvy0">Video<span class="sr-only"> — Echoes of Nature’s Heritage performance</span></a></div>
+          </div>
         </div>
         <details class="documentation">
           <summary>Project documentation (4 images)</summary>
@@ -278,34 +291,36 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 
       <article class="project" id="echostrike-project" aria-labelledby="echostrike-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <p class="project-meta">PAT/SI 515 Motion Capture for Interaction Design · 2026</p>
             <h3 id="echostrike-title">EchoStrike: Spatial Audio Motion Game</h3>
+          </div>
+          <figure class="project-cover">
+            <img src="EchoStrike%20.png" alt="A player holds a marker-covered stick inside a Qualisys motion capture room while playing EchoStrike, surrounded by multiple loudspeakers that create spatial audio.">
+          </figure>
+          <div class="project-body">
             <p>A group project created with Bruce Li and Jingle Chen. EchoStrike is an audio-only game using motion capture and spatial audio as its primary interface. Directional and distance cues communicate threats, hits, misses, defenses, and failures.</p>
             <div class="project-links">
               <a href="https://youtu.be/Fww3unasZ4U?si=suzvtCp42Mac88o7">Video<span class="sr-only"> — EchoStrike demonstration</span></a>
               <a href="Report_EchoStrike.pdf">Report<span class="sr-only"> — EchoStrike PDF</span></a>
             </div>
           </div>
-          <figure class="project-cover">
-            <img src="EchoStrike%20.png" alt="A player holds a marker-covered stick inside a Qualisys motion capture room while playing EchoStrike, surrounded by multiple loudspeakers that create spatial audio.">
-          </figure>
-        
         </div>
       </article>
 
       <article class="project" id="vibrasling-project" aria-labelledby="vibrasling-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <p class="project-meta">PAT 543 Immersive Media · 2026</p>
             <h3 id="vibrasling-title">Vibrasling</h3>
-            <p>A group project created with Justin Mason. Vibrasling is a virtual musical instrument that uses two VR controllers as a slingshot interface. Stretching, aiming, and releasing control pitch, panning, volume, particle synthesis, sound events, and haptic feedback.</p>
-            <div class="project-links"><a href="https://youtu.be/S8NiOdbasYA">Video<span class="sr-only"> — Vibrasling demonstration</span></a><a href="Report%20Assignment%204%20PAT%20543.pdf">Report<span class="sr-only"> — Vibrasling PDF</span></a></div>
           </div>
           <figure class="project-cover">
             <img src="Vibrasling%20Cover.png" alt="Vibrasling virtual reality scene with a slingshot-shaped musical interface in an immersive environment.">
           </figure>
-        
+          <div class="project-body">
+            <p>A group project created with Justin Mason. Vibrasling is a virtual musical instrument that uses two VR controllers as a slingshot interface. Stretching, aiming, and releasing control pitch, panning, volume, particle synthesis, sound events, and haptic feedback.</p>
+            <div class="project-links"><a href="https://youtu.be/S8NiOdbasYA">Video<span class="sr-only"> — Vibrasling demonstration</span></a><a href="Report%20Assignment%204%20PAT%20543.pdf">Report<span class="sr-only"> — Vibrasling PDF</span></a></div>
+          </div>
         </div>
         <details class="documentation">
           <summary>Project documentation (3 images)</summary>
@@ -319,16 +334,17 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 
       <article class="project" id="dew-project" aria-labelledby="dew-title">
         <div class="project-header">
-          <div class="project-summary">
+          <div class="project-heading">
             <p class="project-meta">Fixed media audiovisual composition · 2024</p>
             <h3 id="dew-title">The Dew Waker</h3>
-            <p><em>The Dew Waker</em> is a fixed-media audiovisual composition created with Adobe Premiere and TouchDesigner. Cold purple and blue tones gradually darken as the work evokes falling temperatures and an increasingly oppressive atmosphere. GRM Tools distort marimba samples, while frame-by-frame motion, split screens, and changing color fields translate the sound’s detail and transformation into image. The work was presented at NYCEMF 2024 and ICMC 2024.</p>
-            <div class="project-links"><a href="https://youtu.be/e_6EW7n9FVw">Video<span class="sr-only"> — The Dew Waker audiovisual composition</span></a></div>
           </div>
           <figure class="project-cover">
             <img class="fit-contain" src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
           </figure>
-        
+          <div class="project-body">
+            <p><em>The Dew Waker</em> is a fixed-media audiovisual composition created with Adobe Premiere and TouchDesigner. Cold purple and blue tones gradually darken as the work evokes falling temperatures and an increasingly oppressive atmosphere. GRM Tools distort marimba samples, while frame-by-frame motion, split screens, and changing color fields translate the sound’s detail and transformation into image. The work was presented at NYCEMF 2024 and ICMC 2024.</p>
+            <div class="project-links"><a href="https://youtu.be/e_6EW7n9FVw">Video<span class="sr-only"> — The Dew Waker audiovisual composition</span></a></div>
+          </div>
         </div>
         <details class="documentation">
           <summary>Project documentation (3 images)</summary>
