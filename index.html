@@ -42,6 +42,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .project-header{display:grid;grid-template-columns:minmax(18rem,.9fr) minmax(0,1.1fr)}
 .project-cover{margin:0;border-right:2px solid var(--line);background:var(--soft)}
 .project-cover img{width:100%;height:100%;min-height:26rem;object-fit:cover}
+.project-cover img.fit-contain{object-fit:contain;background:var(--paper)}
 .project-summary{padding:clamp(1.5rem,4vw,3.5rem);display:flex;flex-direction:column;justify-content:center}
 .project-summary p{font-size:1.15rem;max-width:45rem}
 .project-links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
@@ -57,8 +58,6 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .figure-links a{font-weight:700}
 .project-subsection{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
 .project-subsection h4{margin:0 0 .65rem;font-size:1.2rem}
-.references{font-size:.95rem;padding-left:1.25rem}
-.references li+li{margin-top:.75rem}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3rem;align-items:end}
 .contact-links{display:flex;flex-wrap:wrap;gap:1.5rem;font-size:1.2rem;font-weight:700}
 .site-footer{border-top:2px solid var(--line);padding:2rem clamp(1rem,4vw,3rem);font-family:"Courier New",monospace}
@@ -219,7 +218,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
       <article class="project" aria-labelledby="audio-maze-title">
         <div class="project-header">
           <figure class="project-cover">
-            <img src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
+            <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
           </figure>
           <div class="project-summary">
             <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
@@ -236,15 +235,6 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
                 <a href="https://youtu.be/aoRI0HTBn4I">Watch the Audio Maze App Version video on YouTube</a>
                 <a href="Audio%20Maze%20App%20Version%20Report.pdf">Read the Audio Maze App Version report (PDF)</a>
               </div>
-            </div>
-
-            <div class="project-subsection">
-              <h4>References</h4>
-              <ul class="references">
-                <li>Agrimi, E., Battaglini, C., Bottari, D., Gnecco, G., &amp; Leporini, B. (2024). Game accessibility for visually impaired people: A review. <em>Soft Computing, 28</em>(17–18), 10475–10489. <a href="https://doi.org/10.1007/s00500-024-09827-4">https://doi.org/10.1007/s00500-024-09827-4</a></li>
-                <li>Miller, D., Parecki, A., &amp; Douglas, S. A. (2007). Finger Dance: A sound game for blind people. <em>Proceedings of the 9th International ACM SIGACCESS Conference on Computers and Accessibility</em>, 253–254. <a href="https://doi.org/10.1145/1296843.1296898">https://doi.org/10.1145/1296843.1296898</a></li>
-                <li>Yuan, B., &amp; Folmer, E. (2008). Blind Hero: Enabling Guitar Hero for the visually impaired. <em>Proceedings of the 10th International ACM SIGACCESS Conference on Computers and Accessibility</em>, 169–176. <a href="https://doi.org/10.1145/1414471.1414503">https://doi.org/10.1145/1414471.1414503</a></li>
-              </ul>
             </div>
           </div>
         </div>
