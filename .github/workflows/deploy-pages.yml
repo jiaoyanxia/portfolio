@@ -28,22 +28,10 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      - name: Package site
-        run: |
-          tar --dereference --hard-dereference \
-            --directory "." \
-            -cvf "${RUNNER_TEMP}/artifact.tar" \
-            --exclude=".git" \
-            --exclude=".github" \
-            .
-
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-artifact@v4
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/artifact.tar
-          retention-days: 1
-          if-no-files-found: error
+          path: .
 
       - name: Deploy
         id: deployment
