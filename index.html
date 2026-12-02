@@ -150,6 +150,8 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 .project:target{scroll-margin-top:1.5rem}
 .project:target .project-heading h3{outline:3px solid transparent}
 @media(max-width:800px){
+  .project-index{grid-template-columns:1fr;margin-bottom:3rem}
+  .project-index a:nth-child(odd),.project-index a:nth-child(even){padding-left:0;padding-right:0}
   .section{padding:3.5rem 0}
   .project-list{gap:0}
   .project{padding:3rem 0}
