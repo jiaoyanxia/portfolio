@@ -22,16 +22,16 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .primary-nav ul{display:flex;gap:1.5rem;align-items:center;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 .primary-nav a{font-weight:700}
 main{max-width:var(--max);margin:auto;padding:0 clamp(1rem,4vw,3rem)}
-.hero{padding:clamp(4rem,10vw,8rem) 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(16rem,.6fr) minmax(0,1.4fr);grid-template-areas:"portrait copy";gap:clamp(2rem,7vw,6rem);align-items:end}
-.hero>div{grid-area:copy}
+.hero{padding:clamp(4rem,10vw,8rem) 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(16rem,.6fr) minmax(0,1.4fr);grid-template-areas:"portrait copy";gap:clamp(2rem,7vw,6rem);align-items:stretch}
+.hero>div{grid-area:copy;display:flex;flex-direction:column;justify-content:flex-end}
 .eyebrow,.project-meta{font-family:"Courier New",monospace;font-size:.95rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 h1,h2,h3{line-height:.98;letter-spacing:-.05em;margin-top:0}
 h1{font-size:clamp(4rem,13vw,10rem);margin-bottom:1rem}
 h2{font-size:clamp(2.7rem,7vw,6rem);margin-bottom:2rem}
 h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .hero-intro{font-size:clamp(1.35rem,2.7vw,2.2rem);line-height:1.15;margin:0}
-.hero-portrait{grid-area:portrait;margin:0;justify-self:start;width:min(100%,24rem)}
-.hero-portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center}
+.hero-portrait{grid-area:portrait;margin:0;justify-self:start;align-self:stretch;width:min(100%,24rem);height:100%;overflow:hidden}
+.hero-portrait img{width:100%;height:100%;object-fit:cover;object-position:center}
 .section{padding:clamp(4rem,9vw,8rem) 0;border-bottom:1px solid var(--line)}
 .bio-grid{display:grid;grid-template-columns:minmax(12rem,.4fr) minmax(0,1fr);gap:clamp(2rem,7vw,7rem)}
 .bio-copy{font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.28;margin:0}
@@ -68,6 +68,8 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
  .primary-nav ul{gap:1rem}
  .hero,.bio-grid,.project-header,.contact{grid-template-columns:1fr}
  .hero{grid-template-areas:"copy" "portrait"}
+ .hero-portrait{height:auto}
+ .hero-portrait img{height:auto;aspect-ratio:4/5}
  .project-cover{border-right:0;border-bottom:2px solid var(--line)}
  .project-cover img{min-height:0;aspect-ratio:4/3}
  .project-gallery,.project-gallery.three-up{grid-template-columns:1fr}
@@ -187,7 +189,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
         <div class="project-gallery" aria-label="TAMIE project documentation">
           <figure><img src="TAMIE1.jpg" alt="Close view of a Reactable interface with physical objects carrying fiducial markers that allow the system to identify their positions and movements."><figcaption>Reactable objects with fiducial markers used to map movement to sound.</figcaption></figure>
           <figure>
-            <img src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
+            <img class="fit-contain" src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
             <figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption>
             <div class="figure-links">
               <a href="https://www.youtube.com/watch?v=u_oP1QUGjHc">Video</a>
@@ -266,7 +268,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
       <article class="project" aria-labelledby="dew-title">
         <div class="project-header">
           <figure class="project-cover">
-            <img src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
+            <img class="fit-contain" src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
           </figure>
           <div class="project-summary">
             <p class="project-meta">Fixed media audiovisual composition · 2024</p>
