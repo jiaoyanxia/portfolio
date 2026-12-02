@@ -51,6 +51,12 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .project-gallery.three-up{grid-template-columns:repeat(3,minmax(0,1fr))}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .project-gallery figcaption{padding:.75rem 1rem;font-size:.95rem;border-top:1px solid var(--line)}
+.figure-links{padding:0 1rem 1rem;display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+.figure-links a{font-weight:700}
+.project-subsection{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.project-subsection h4{margin:0 0 .65rem;font-size:1.2rem}
+.references{font-size:.95rem;padding-left:1.25rem}
+.references li+li{margin-top:.75rem}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3rem;align-items:end}
 .contact-links{display:flex;flex-wrap:wrap;gap:1.5rem;font-size:1.2rem;font-weight:700}
 .site-footer{border-top:2px solid var(--line);padding:2rem clamp(1rem,4vw,3rem);font-family:"Courier New",monospace}
@@ -172,14 +178,19 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
             <div class="project-links">
               <a href="https://tamie-umich.github.io/">Visit the TAMIE project website</a>
-              <a href="https://www.youtube.com/watch?v=u_oP1QUGjHc">Watch the Cube interaction video on YouTube</a>
-              <a href="Yixuan%27s%20report%20for%20Assignment%202.pdf">Read the Cube project report (PDF)</a>
             </div>
           </div>
         </div>
         <div class="project-gallery" aria-label="TAMIE project documentation">
           <figure><img src="TAMIE1.jpg" alt="Close view of a Reactable interface with physical objects carrying fiducial markers that allow the system to identify their positions and movements."><figcaption>Reactable objects with fiducial markers used to map movement to sound.</figcaption></figure>
-          <figure><img src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces."><figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption></figure>
+          <figure>
+            <img src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
+            <figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption>
+            <div class="figure-links">
+              <a href="https://www.youtube.com/watch?v=u_oP1QUGjHc">Watch the Cube interaction video on YouTube</a>
+              <a href="Yixuan%27s%20report%20for%20Assignment%202.pdf">Read the Cube project report (PDF)</a>
+            </div>
+          </figure>
         </div>
       </article>
 
@@ -195,6 +206,40 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
             <div class="project-links">
               <a href="https://youtu.be/Fww3unasZ4U?si=suzvtCp42Mac88o7">Watch the EchoStrike project video on YouTube</a>
               <a href="Report_EchoStrike.pdf">Read the EchoStrike project report (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" aria-labelledby="audio-maze-title">
+        <div class="project-header">
+          <figure class="project-cover">
+            <img src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
+          </figure>
+          <div class="project-summary">
+            <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
+            <h3 id="audio-maze-title">Audio Maze Arduino Version</h3>
+            <p>Inspired by research on games for visually impaired players, this project responds to blind players’ sensitivity to spatial sound cues. The Arduino version presents a maze that can be navigated entirely through sound.</p>
+            <div class="project-links">
+              <a href="https://youtu.be/T2zM1qOS16g">Watch the Audio Maze Arduino Version video on YouTube</a>
+            </div>
+
+            <div class="project-subsection">
+              <h4>Audio Maze App Version</h4>
+              <p>Developed later in PAT 515 Motion Capture for Interaction Design, the mobile app version extends the audio maze with haptic feedback to provide an additional channel for navigation and interaction.</p>
+              <div class="project-links">
+                <a href="https://youtu.be/aoRI0HTBn4I">Watch the Audio Maze App Version video on YouTube</a>
+                <a href="Audio%20Maze%20App%20Version%20Report.pdf">Read the Audio Maze App Version report (PDF)</a>
+              </div>
+            </div>
+
+            <div class="project-subsection">
+              <h4>References</h4>
+              <ul class="references">
+                <li>Agrimi, E., Battaglini, C., Bottari, D., Gnecco, G., &amp; Leporini, B. (2024). Game accessibility for visually impaired people: A review. <em>Soft Computing, 28</em>(17–18), 10475–10489. <a href="https://doi.org/10.1007/s00500-024-09827-4">https://doi.org/10.1007/s00500-024-09827-4</a></li>
+                <li>Miller, D., Parecki, A., &amp; Douglas, S. A. (2007). Finger Dance: A sound game for blind people. <em>Proceedings of the 9th International ACM SIGACCESS Conference on Computers and Accessibility</em>, 253–254. <a href="https://doi.org/10.1145/1296843.1296898">https://doi.org/10.1145/1296843.1296898</a></li>
+                <li>Yuan, B., &amp; Folmer, E. (2008). Blind Hero: Enabling Guitar Hero for the visually impaired. <em>Proceedings of the 10th International ACM SIGACCESS Conference on Computers and Accessibility</em>, 169–176. <a href="https://doi.org/10.1145/1414471.1414503">https://doi.org/10.1145/1414471.1414503</a></li>
+              </ul>
             </div>
           </div>
         </div>
