@@ -47,6 +47,9 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .project-gallery{padding:clamp(1rem,3vw,2rem);border-top:2px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem)}
 .project-gallery figure{margin:0;border:1px solid var(--line);background:var(--paper)}
 .project-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.project-gallery img.fit-contain{object-fit:contain;background:var(--soft)}
+.project-gallery.three-up{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .project-gallery figcaption{padding:.75rem 1rem;font-size:.95rem;border-top:1px solid var(--line)}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3rem;align-items:end}
 .contact-links{display:flex;flex-wrap:wrap;gap:1.5rem;font-size:1.2rem;font-weight:700}
@@ -58,7 +61,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
  .hero,.bio-grid,.project-header,.contact{grid-template-columns:1fr}
  .project-cover{border-right:0;border-bottom:2px solid var(--line)}
  .project-cover img{min-height:0;aspect-ratio:4/3}
- .project-gallery{grid-template-columns:1fr}
+ .project-gallery,.project-gallery.three-up{grid-template-columns:1fr}
 }
 @media(max-width:420px){
  body{font-size:1rem}
@@ -151,7 +154,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
           </div>
         </div>
         <div class="project-gallery" aria-label="Echoes of Nature's Heritage project documentation">
-          <figure><img src="IMG_6801%204.JPG" alt="Close view of a performer wearing the ToothChain musical interface around her mouth, with transparent sensor modules, chains, and colored wires."><figcaption>Performer wearing the ToothChain musical interface.</figcaption></figure>
+          <figure><img class="fit-contain" src="IMG_6801%204.JPG" alt="Close view of a performer wearing the ToothChain musical interface around her mouth, with transparent sensor modules, chains, and colored wires."><figcaption>Performer wearing the ToothChain musical interface.</figcaption></figure>
           <figure><img src="IMG_4172%202.jpg" alt="Wide view of a live performance in front of a large green projection filled with organic textures, tracking boxes, numbers, and connecting lines."><figcaption>Live performance with responsive green projection.</figcaption></figure>
           <figure><img src="1BC5B7D7-49C6-4036-B35B-69788FE3F7B6%202.JPG" alt="Wide stage view with a performer at an electronic workstation beneath a large green and white projected composition."><figcaption>Projected visual environment during the live performance.</figcaption></figure>
           <figure><img src="E9DA5E0B-EA1D-4FCB-B218-6CFD0F10EFC6.JPG" alt="ToothChain prototype laid on a table with transparent sensor modules, metal chains, colored wires, a breadboard, and an Arduino."><figcaption>ToothChain prototype and connected electronics.</figcaption></figure>
@@ -202,10 +205,10 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
             <p class="project-meta">PAT 543 Immersive Media · 2026</p>
             <h3 id="vibrasling-title">Vibrasling</h3>
             <p>A group project created with Justin Mason. Vibrasling is a virtual musical instrument that uses two VR controllers as a slingshot interface. Stretching, aiming, and releasing control pitch, panning, volume, particle synthesis, sound events, and haptic feedback.</p>
-            <div class="project-links"><a href="https://youtu.be/S8NiOdbasYA">Watch the Vibrasling project video on YouTube</a></div>
+            <div class="project-links"><a href="https://youtu.be/S8NiOdbasYA">Watch the Vibrasling project video on YouTube</a><a href="Report%20Assignment%204%20PAT%20543.pdf">Read the Vibrasling project report (PDF)</a></div>
           </div>
         </div>
-        <div class="project-gallery" aria-label="Vibrasling project documentation">
+        <div class="project-gallery three-up" aria-label="Vibrasling project documentation">
           <figure><img src="Vibrasling%201.png" alt="First-person virtual-reality view of Earth with two controller representations forming the Vibrasling interface."><figcaption>Vibrasling interface inside the immersive virtual environment.</figcaption></figure>
           <figure><img src="Vibrasling%202.png" alt="Close view of two black VR controllers physically connected by a blue elastic band to create the slingshot interaction."><figcaption>Two VR controllers connected by an elastic band.</figcaption></figure>
           <figure><img src="Vibrasling%203.png" alt="A user wearing a VR headset tests Vibrasling with two controllers in front of a widescreen monitor displaying the virtual environment."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure>
@@ -220,12 +223,22 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
           <div class="project-summary">
             <p class="project-meta">Fixed media audiovisual composition · 2024</p>
             <h3 id="dew-title">The Dew Waker</h3>
-            <p>A fixed media audiovisual composition exploring image, texture, and transformation through layered electronic sound and projected visuals. It was presented at NYCEMF 2024 and ICMC 2024.</p>
+            <p><em>The Dew Waker</em> is a fixed-media audiovisual composition created with Adobe Premiere and TouchDesigner. Cold purple and blue tones gradually darken as the work evokes falling temperatures and an increasingly oppressive atmosphere. GRM Tools distort marimba samples, while frame-by-frame motion, split screens, and changing color fields translate the sound’s detail and transformation into image. The work was presented at NYCEMF 2024 and ICMC 2024.</p>
             <div class="project-links"><a href="https://youtu.be/e_6EW7n9FVw">Watch The Dew Waker project video on YouTube</a></div>
           </div>
         </div>
-        <div class="project-gallery" aria-label="The Dew Waker project documentation">
+        <div class="project-gallery three-up" aria-label="The Dew Waker project documentation">
+          <figure>
+            <img src="The%20Dew%20Waker%201.jpg" alt="Abstract frame from The Dew Waker with an icy blue textured field surrounding a magenta panel and a blurred purple form." aria-describedby="dew-image-1-description">
+            <figcaption>Cold blue and violet textures surrounding a layered central frame.</figcaption>
+            <p class="sr-only" id="dew-image-1-description">An abstract audiovisual still dominated by cold blue, violet, and magenta. A rectangular panel sits at the center of an icy, textured blue field. Inside the panel, a blurred dark-purple form stretches horizontally above a red-magenta lower area, suggesting organic material altered by temperature and motion.</p>
+          </figure>
           <figure><img src="2A1F9451%4047C30B24.CF738566.jpg" alt="Curved display installation showing violet, blue, and cyan imagery from The Dew Waker in a gallery interior."><figcaption>The Dew Waker presented on a curved architectural display.</figcaption></figure>
+          <figure>
+            <img src="The%20Dew%20Waker%20%203.jpg" alt="Electric-blue abstract forms emerging from a black background in The Dew Waker." aria-describedby="dew-image-3-description">
+            <figcaption>Fragmented electric-blue forms against a darkening background.</figcaption>
+            <p class="sr-only" id="dew-image-3-description">An abstract still with a nearly black background and a large saturated blue form at the center. Cyan and white highlights reveal several smaller distorted shapes within the mass, while rough vertical textures rise behind it. The fragmented forms evoke active creatures gradually being absorbed into a colder, darker environment.</p>
+          </figure>
         </div>
       </article>
     </div>
