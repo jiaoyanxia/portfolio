@@ -54,10 +54,11 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
 .project-gallery.three-up{grid-template-columns:repeat(3,minmax(0,1fr))}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .project-gallery figcaption{padding:.75rem 1rem;font-size:.95rem;border-top:1px solid var(--line)}
-.figure-links{padding:0 1rem 1rem;display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+.figure-links{padding:0 1rem 1rem;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:1.25rem}
 .figure-links a{font-weight:700}
 .project-subsection{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
 .project-subsection h4{margin:0 0 .65rem;font-size:1.2rem}
+.project-subsection.intro{margin-top:1rem;padding-top:0;border-top:0}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3rem;align-items:end}
 .contact-links{display:flex;flex-wrap:wrap;gap:1.5rem;font-size:1.2rem;font-weight:700}
 .site-footer{border-top:2px solid var(--line);padding:2rem clamp(1rem,4vw,3rem);font-family:"Courier New",monospace}
@@ -179,7 +180,7 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
             <h3 id="tamie-title">TAMIE / Trainable Accessible Musical Instruments</h3>
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
             <div class="project-links">
-              <a href="https://tamie-umich.github.io/">Website</a>
+              <a href="https://tamie-umich.github.io/">TAMIE Website</a>
             </div>
           </div>
         </div>
@@ -219,15 +220,20 @@ h3{font-size:clamp(2rem,4vw,3.7rem);margin-bottom:1rem}
             <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
           </figure>
           <div class="project-summary">
-            <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
-            <h3 id="audio-maze-title">Audio Maze Arduino Version</h3>
-            <p>Inspired by research on games for visually impaired players, this project responds to blind players’ sensitivity to spatial sound cues. The Arduino version presents a maze that can be navigated entirely through sound.</p>
-            <div class="project-links">
-              <a href="https://youtu.be/T2zM1qOS16g">Video</a>
+            <h3 id="audio-maze-title">Audio Maze</h3>
+
+            <div class="project-subsection intro">
+              <h4>Arduino Version</h4>
+              <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
+              <p>Inspired by research on games for visually impaired players, this project responds to blind players’ sensitivity to spatial sound cues. The Arduino version presents a maze that can be navigated entirely through sound.</p>
+              <div class="project-links">
+                <a href="https://youtu.be/T2zM1qOS16g">Video</a>
+              </div>
             </div>
 
             <div class="project-subsection">
-              <h4>Audio Maze App Version</h4>
+              <h4>App Version</h4>
+              <p class="project-meta">PAT 515 Motion Capture for Interaction Design · 2026</p>
               <p>Developed later in PAT 515 Motion Capture for Interaction Design, the mobile app version extends the audio maze with haptic feedback to provide an additional channel for navigation and interaction.</p>
               <div class="project-links">
                 <a href="https://youtu.be/aoRI0HTBn4I">Video</a>
