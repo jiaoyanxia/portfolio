@@ -105,6 +105,64 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.skip-link{display:none}}
 @media(forced-colors:active){.project,.project-cover,.project-gallery,.project-gallery figure{border-color:CanvasText}}
+
+/* Compact desktop portfolio layout */
+@media (min-width:801px){
+  .hero{padding:2.5rem clamp(2rem,4vw,3rem);gap:clamp(2rem,3vw,2.5rem)}
+  .hero-portrait{max-width:400px}
+  .hero-portrait img{max-height:340px;object-fit:cover}
+  .hero h1{font-size:clamp(4rem,7vw,5.75rem);margin-bottom:.75rem}
+  .hero-intro{font-size:1.3rem}
+  .section{padding:3.5rem 0}
+  .about-card{padding:2rem 2.25rem}
+  .project-index{margin-bottom:3.5rem}
+  .project-list{gap:0}
+  .project{padding:3.5rem 0}
+  .project-header{
+    display:grid;
+    grid-template-columns:minmax(16rem,2fr) minmax(0,3fr);
+    grid-template-areas:"cover heading" "cover body";
+    column-gap:clamp(2rem,3.2vw,2.5rem);
+    row-gap:.8rem;
+    align-items:start
+  }
+  .project-heading{grid-area:heading}
+  .project-cover{grid-area:cover;width:100%;max-width:460px;justify-self:start}
+  .project-cover img,.project-cover img.fit-contain{
+    width:100%;max-width:460px;max-height:280px;height:auto;object-fit:contain;object-position:left top
+  }
+  .project-body{grid-area:body;max-width:65ch}
+  .project-heading h3{font-size:clamp(1.75rem,2.5vw,2rem)}
+  .documentation{margin:1.5rem 0 0 calc(40% + 1.5rem)}
+  .project-gallery img,.project-gallery img.fit-contain{
+    width:100%;height:auto;max-height:260px;object-fit:contain;object-position:left top
+  }
+  .project-gallery.three-up{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.documentation summary{list-style:none;position:relative;padding-left:1.35rem}
+.documentation summary::-webkit-details-marker{display:none}
+.documentation summary::before{content:"▸";position:absolute;left:0;top:.6rem}
+.documentation[open] summary::before{content:"▾"}
+.documentation summary::after{content:" — collapsed";font-weight:400;color:var(--muted)}
+.documentation[open] summary::after{content:" — expanded"}
+.full-size-link{display:inline-block;margin-top:.5rem;font-size:.9rem;font-weight:700}
+.back-to-work{display:inline-block;margin-top:1.5rem;font-size:.9rem;font-weight:700}
+.project:target{scroll-margin-top:1.5rem}
+.project:target .project-heading h3{outline:3px solid transparent}
+@media(max-width:800px){
+  .section{padding:3.5rem 0}
+  .project-list{gap:0}
+  .project{padding:3rem 0}
+  .project-header{grid-template-areas:"heading" "cover" "body";gap:1.25rem}
+  .project-heading{grid-area:heading}
+  .project-cover{grid-area:cover}
+  .project-body{grid-area:body}
+  .documentation{margin-top:1.25rem}
+}
+@media(max-width:1000px) and (min-width:801px){
+  .project-header{grid-template-columns:minmax(14rem,42%) minmax(0,58%);column-gap:2rem}
+}
+
 </style>
 <!-- deployment refresh -->
 </head>
@@ -206,6 +264,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           </figure>
         </div>
         </details>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
       <article class="project" id="audio-maze-project" aria-labelledby="audio-maze-title">
@@ -237,6 +296,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
             </div>
           </div>
         </div>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
       <article class="project" id="moodlog-project" aria-labelledby="moodlog-title">
@@ -262,6 +322,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           <figure><img src="Moodlog4.JPG" alt="Performer framed by vivid blue and purple audiovisual projections during Moodlog."><figcaption>Live audiovisual response in performance.</figcaption></figure>
         </div>
         </details>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
       <article class="project" id="echoes-project" aria-labelledby="echoes-title">
@@ -287,6 +348,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           <figure><img src="E9DA5E0B-EA1D-4FCB-B218-6CFD0F10EFC6.JPG" alt="ToothChain prototype laid on a table with transparent sensor modules, metal chains, colored wires, a breadboard, and an Arduino."><figcaption>ToothChain prototype and connected electronics.</figcaption></figure>
         </div>
         </details>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
       <article class="project" id="echostrike-project" aria-labelledby="echostrike-title">
@@ -306,6 +368,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
             </div>
           </div>
         </div>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
       <article class="project" id="vibrasling-project" aria-labelledby="vibrasling-title">
@@ -330,6 +393,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           <figure><img src="Vibrasling%203.png" alt="A user wearing a VR headset tests Vibrasling with two controllers in front of a widescreen monitor displaying the virtual environment."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure>
         </div>
         </details>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
       <article class="project" id="dew-project" aria-labelledby="dew-title">
@@ -362,6 +426,7 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
           </figure>
         </div>
         </details>
+        <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
     </div>
   </section>
@@ -386,5 +451,34 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
     <a href="#top">Back to top</a>
   </div>
 </footer>
+
+<script>
+(() => {
+  document.querySelectorAll('.project-index a').forEach(link => {
+    link.addEventListener('click', () => {
+      const project = document.querySelector(link.getAttribute('href'));
+      const heading = project && project.querySelector('h3');
+      if (!heading) return;
+      heading.setAttribute('tabindex', '-1');
+      window.setTimeout(() => heading.focus({preventScroll:true}), 450);
+    });
+  });
+
+  document.querySelectorAll('.project-gallery figure').forEach((figure, index) => {
+    const image = figure.querySelector('img');
+    if (!image) return;
+    const link = document.createElement('a');
+    link.className = 'full-size-link';
+    link.href = image.getAttribute('src');
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = 'View full-size image';
+    const description = image.getAttribute('alt') || ('project image ' + (index + 1));
+    link.setAttribute('aria-label', 'View full-size image: ' + description);
+    figure.appendChild(link);
+  });
+})();
+</script>
+
 </body>
 </html>
