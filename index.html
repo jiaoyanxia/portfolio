@@ -287,6 +287,60 @@ a:hover{text-decoration-thickness:2px}
 .back-to-work{font-weight:400;color:var(--accent)}
 .contact-links{font-weight:500}
 @media(max-width:800px){h2{font-size:1.875rem}h3,.project-heading h3{font-size:1.5rem}.hero h1{font-size:clamp(3rem,15vw,4rem)}}
+
+/* Desktop layout refinement */
+:root{--space-1:.5rem;--space-2:2rem;--space-3:4rem;--space-4:5rem}
+main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
+.hero{background:var(--paper);grid-template-columns:minmax(0,38fr) minmax(0,62fr);grid-template-areas:"portrait copy";column-gap:clamp(3rem,4.5vw,4rem);padding:var(--space-3) 0;align-items:center}
+.hero-portrait{grid-area:portrait;justify-self:start;max-width:none;border-bottom:0}
+.hero>div{grid-area:copy;align-items:flex-start}
+.hero .eyebrow{margin:0 0 .5rem}
+.hero h1{margin:0 0 1rem;white-space:nowrap}
+.hero-intro{margin:0}
+.section{padding:var(--space-3) 0}
+.about-columns{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);grid-template-areas:"about-title presentations-title" "about-copy presentations-list";column-gap:3rem;row-gap:1.5rem;align-items:start}
+.about-columns>h2{grid-area:about-title;margin:0;align-self:end}
+.about-columns>.about-intro{grid-area:about-copy}
+.about-columns>h3{grid-area:presentations-title;margin:0;font-size:1.25rem;line-height:1.2;font-weight:600;letter-spacing:0;align-self:end}
+.about-presentations{grid-area:presentations-list}
+.about-intro p{margin:0 0 1rem}
+.presentation-list{gap:0}
+.presentation-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;padding:.625rem 0;border-bottom:1px solid #e2e2e2;align-items:baseline}
+.presentation-list li:first-child{padding-top:0}
+.presentation-list li span:first-child{text-align:left}
+.presentation-list li span:last-child{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.project-heading h3{font-size:1.75rem}
+.project-subtitle{margin:.25rem 0 0;color:var(--body-text);font-size:1rem;font-weight:400}
+.project-header{grid-template-columns:minmax(0,7fr) minmax(0,13fr);column-gap:2rem;row-gap:1rem;align-items:start}
+.project-cover{max-width:none}
+.project-cover img,.project-cover img.fit-contain{max-width:100%}
+.project-body{max-width:65ch}
+.contribution{border:0;padding:0;margin:1.5rem 0}
+.contribution strong{font-size:1rem;font-weight:600;margin-bottom:.5rem}
+.project-links,.figure-links{gap:1rem}
+.documentation{margin:1.5rem 0 0 calc((100% - 2rem)*.35 + 2rem)}
+.documentation summary,.project-links a,.figure-links a{font-size:1rem;font-weight:500;color:var(--accent)}
+.back-to-work{display:block;width:max-content;margin:1.5rem 0 0 calc((100% - 2rem)*.35 + 2rem);font-size:.875rem}
+.project{padding:var(--space-3) 0}
+.audio-maze-project .project-header{grid-template-columns:minmax(0,7fr) minmax(0,13fr);grid-template-areas:"cover heading" "body body";column-gap:2rem;row-gap:1.5rem}
+.audio-maze-project .project-cover{grid-area:cover}
+.audio-maze-project .project-heading{grid-area:heading;align-self:center}
+.audio-maze-project .project-body{grid-area:body;max-width:none}
+.audio-maze-overview{max-width:65ch;margin:0 0 1.5rem}
+.audio-maze-versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.audio-maze-project .project-subsection{margin:0;padding:1.5rem 0 0;border-top:1px solid #e2e2e2}
+.audio-maze-project .back-to-work{margin-left:0}
+.section-title-row>.string-mark,.footer-signature .string-mark{display:inline-grid}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr;grid-template-areas:"copy" "portrait";gap:2rem;padding:2.5rem 0}
+ .hero-portrait{width:min(100%,28rem)}
+ .hero h1{white-space:normal}
+ .about-columns{grid-template-columns:1fr;grid-template-areas:"about-title" "about-copy" "presentations-title" "presentations-list";gap:1.5rem}
+ .about-columns>h3{margin-top:1rem}
+ .project-header,.audio-maze-project .project-header{grid-template-columns:1fr;grid-template-areas:"heading" "cover" "body";gap:1.5rem}
+ .audio-maze-versions{grid-template-columns:1fr}
+ .documentation,.back-to-work{margin-left:0}
+}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -322,19 +376,19 @@ a:hover{text-decoration-thickness:2px}
 
   <section class="section" id="bio" aria-labelledby="bio-heading">
     <div class="about-card">
-      <h2 id="bio-heading">About</h2>
       <div class="about-columns">
+        <h2 id="bio-heading">About</h2>
         <div class="about-intro">
           <p>I am a second-year master's student in Media Arts and a graduate student research assistant at the University of Michigan.</p>
           <p>My research explores accessible musical instruments, interactive music, and tangible interaction.</p>
         </div>
+        <h3 id="presentations-heading">Selected presentations</h3>
         <div class="about-presentations">
-          <h3>Selected presentations</h3>
-          <ul class="presentation-list" aria-label="Selected presentations">
-            <li>NIME · 2025</li>
-            <li>ICMC · 2024, 2025</li>
-            <li>MUSICACOUSTICA · 2024</li>
-            <li>NYCEMF · 2024</li>
+          <ul class="presentation-list" aria-labelledby="presentations-heading">
+            <li><span>NIME</span><span>2025</span></li>
+            <li><span>ICMC</span><span>2024, 2025</span></li>
+            <li><span>MUSICACOUSTICA</span><span>2024</span></li>
+            <li><span>NYCEMF</span><span>2024</span></li>
           </ul>
         </div>
       </div>
@@ -379,12 +433,13 @@ a:hover{text-decoration-thickness:2px}
       <article class="project" id="tamie-project" aria-labelledby="tamie-title">
         <div class="project-header">
           <div class="project-heading">
-            <h3 id="tamie-title">TAMIE / Trainable Accessible Musical Instruments</h3>
+            <h3 id="tamie-title">TAMIE</h3>
+            <p class="project-subtitle">Trainable Accessible Musical Instruments</p>
             <p class="project-meta">2025–present</p>
             <p class="project-keywords">Accessibility · Co-design · Tangible interaction</p>
           </div>
           <figure class="project-cover">
-            <img src="TAMIE%20Cover.svg" alt="Abstract TAMIE illustration showing a dotted pink gesture path transforming into a smooth sound wave.">
+            <img src="TAMIE1.jpg" alt="Close view of the TAMIE Reactable prototype with physical objects carrying fiducial markers used to track position and movement.">
           </figure>
           <div class="project-body">
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
@@ -395,9 +450,8 @@ a:hover{text-decoration-thickness:2px}
           </div>
         </div>
         <details class="documentation">
-          <summary>Documentation (2 images)</summary>
+          <summary>Documentation (1 image)</summary>
           <div class="project-gallery" aria-label="TAMIE project documentation">
-          <figure><img src="TAMIE1.jpg" alt="Close view of a Reactable interface with physical objects carrying fiducial markers that allow the system to identify their positions and movements."><figcaption>Reactable objects with fiducial markers used to map movement to sound.</figcaption></figure>
           <figure>
             <img class="fit-contain" src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
             <figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption>
@@ -411,7 +465,7 @@ a:hover{text-decoration-thickness:2px}
         <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
-      <article class="project" id="audio-maze-project" aria-labelledby="audio-maze-title">
+      <article class="project audio-maze-project" id="audio-maze-project" aria-labelledby="audio-maze-title">
         <div class="project-header">
           <div class="project-heading">
             <h3 id="audio-maze-title">Audio Maze</h3>
@@ -422,23 +476,25 @@ a:hover{text-decoration-thickness:2px}
             <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
           </figure>
           <div class="project-body">
-            <div class="project-subsection intro">
-              <h4>Arduino Version</h4>
-              <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
-              <p>Inspired by research on games for visually impaired players, this project responds to blind players’ sensitivity to spatial sound cues. The Arduino version presents a maze that can be navigated entirely through sound.</p>
-              <div class="project-links">
-                <a href="https://youtu.be/T2zM1qOS16g">Watch demo<span class="sr-only"> — Audio Maze Arduino Version demonstration</span></a>
-              </div>
-            </div>
-
-            <div class="project-subsection">
-              <h4>App Version</h4>
-              <p class="project-meta">PAT 515 Motion Capture for Interaction Design · 2026</p>
-              <p>Developed later in PAT 515 Motion Capture for Interaction Design, the mobile app version extends the audio maze with haptic feedback to provide an additional channel for navigation and interaction.</p>
-              <div class="project-links">
-                <a href="https://youtu.be/aoRI0HTBn4I">Watch demo<span class="sr-only"> — Audio Maze App Version demonstration</span></a>
-                <a href="Audio%20Maze%20App%20Version%20Report.pdf">Read report (PDF)<span class="sr-only"> — Audio Maze App Version PDF</span></a>
-              </div>
+            <p class="audio-maze-overview">Audio Maze explores nonvisual navigation through spatial audio and haptic feedback across an Arduino prototype and a mobile app.</p>
+            <div class="audio-maze-versions">
+              <section class="project-subsection intro" aria-labelledby="arduino-version-heading">
+                <h4 id="arduino-version-heading">Arduino Version</h4>
+                <p class="project-meta">PAT 551 Interactive Media Design I · 2025</p>
+                <p>Inspired by research on games for visually impaired players, this project responds to blind players’ sensitivity to spatial sound cues. The Arduino version presents a maze that can be navigated entirely through sound.</p>
+                <div class="project-links">
+                  <a href="https://youtu.be/T2zM1qOS16g">Watch demo<span class="sr-only"> — Audio Maze Arduino Version demonstration</span></a>
+                </div>
+              </section>
+              <section class="project-subsection" aria-labelledby="app-version-heading">
+                <h4 id="app-version-heading">App Version</h4>
+                <p class="project-meta">PAT 515 Motion Capture for Interaction Design · 2026</p>
+                <p>Developed later in PAT 515 Motion Capture for Interaction Design, the mobile app version extends the audio maze with haptic feedback to provide an additional channel for navigation and interaction.</p>
+                <div class="project-links">
+                  <a href="https://youtu.be/aoRI0HTBn4I">Watch demo<span class="sr-only"> — Audio Maze App Version demonstration</span></a>
+                  <a href="Audio%20Maze%20App%20Version%20Report.pdf">Read report (PDF)<span class="sr-only"> — Audio Maze App Version PDF</span></a>
+                </div>
+              </section>
             </div>
           </div>
         </div>
