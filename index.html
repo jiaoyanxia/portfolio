@@ -392,6 +392,47 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
     object-fit:contain;
   }
 }
+
+/* Full-width documentation galleries */
+.documentation{width:100%;margin:1.5rem 0 0}
+.documentation summary{margin:0}
+.project-gallery{width:100%;padding-top:1.5rem;gap:1.5rem;align-items:start}
+.project-gallery.gallery-count-1{grid-template-columns:minmax(0,1fr)}
+.project-gallery.gallery-count-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-gallery.gallery-count-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-gallery.gallery-count-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.project-gallery figure{display:grid;grid-template-rows:200px auto auto;align-content:start;min-width:0;margin:0}
+.project-gallery figure>img,
+.project-gallery figure>img.fit-contain,
+#vibrasling-project .project-gallery figure:first-child>img,
+#vibrasling-project .project-gallery figure:nth-child(2)>img,
+#vibrasling-project .project-gallery figure:nth-child(3)>img{
+  grid-row:1;display:block;width:100%;height:200px;max-height:200px;
+  object-fit:contain;object-position:center;margin:0
+}
+.project-gallery figcaption{grid-row:2;align-self:start;padding:.75rem 0 0;text-align:left}
+.project-gallery .figure-links,
+.project-gallery .full-size-link{align-self:start}
+#vibrasling-project .project-gallery figure:first-child{grid-column:auto}
+@media(min-width:700px) and (max-width:1099px){
+  .project-gallery.gallery-count-3,
+  .project-gallery.gallery-count-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:699px){
+  .project-gallery,
+  .project-gallery.gallery-count-1,
+  .project-gallery.gallery-count-2,
+  .project-gallery.gallery-count-3,
+  .project-gallery.gallery-count-4{grid-template-columns:1fr}
+  .project-gallery figure{grid-template-rows:auto auto auto}
+  .project-gallery figure>img,
+  .project-gallery figure>img.fit-contain,
+  #vibrasling-project .project-gallery figure:first-child>img,
+  #vibrasling-project .project-gallery figure:nth-child(2)>img,
+  #vibrasling-project .project-gallery figure:nth-child(3)>img{
+    grid-row:auto;width:100%;height:auto;max-height:none;object-fit:contain
+  }
+}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -502,7 +543,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
         </div>
         <details class="documentation">
           <summary>Documentation (1 image)</summary>
-          <div class="project-gallery" aria-label="TAMIE project documentation">
+          <div class="project-gallery gallery-count-1" aria-label="TAMIE project documentation">
           <figure>
             <img class="fit-contain" src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
             <figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption>
@@ -569,7 +610,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
         </div>
         <details class="documentation">
           <summary>Documentation (4 images)</summary>
-          <div class="project-gallery" aria-label="Moodlog project documentation">
+          <div class="project-gallery gallery-count-4" aria-label="Moodlog project documentation">
           <figure><img src="Moodlog1.jpg" alt="Wide view of the Moodlog stage with blue and purple projected visuals and the performer at a computer station."><figcaption>Stage presentation and projected visual system.</figcaption></figure>
           <figure><img src="Moodlog2.jpg" alt="Performer interacting with wearable and handheld components during the Moodlog performance."><figcaption>Embodied interaction during the performance.</figcaption></figure>
           <figure><img src="Moodlog3.jpg" alt="Performer interacting with the Ring-Con controller during the Moodlog performance."><figcaption>Performer interacting with the Ring-Con controller during Moodlog.</figcaption></figure>
@@ -618,7 +659,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
         </div>
         <details class="documentation">
           <summary>Documentation (4 images)</summary>
-          <div class="project-gallery" aria-label="Echoes of Nature's Heritage project documentation">
+          <div class="project-gallery gallery-count-4" aria-label="Echoes of Nature's Heritage project documentation">
           <figure><img class="fit-contain" src="IMG_6801%204.JPG" alt="Close view of a performer wearing the ToothChain musical interface around her mouth, with transparent sensor modules, chains, and colored wires."><figcaption>Performer wearing the ToothChain musical interface.</figcaption></figure>
           <figure><img src="IMG_4172%202.jpg" alt="Wide view of a live performance in front of a large green projection filled with organic textures, tracking boxes, numbers, and connecting lines."><figcaption>Live performance with responsive green projection.</figcaption></figure>
           <figure><img src="1BC5B7D7-49C6-4036-B35B-69788FE3F7B6%202.JPG" alt="Wide stage view with a performer at an electronic workstation beneath a large green and white projected composition."><figcaption>Projected visual environment during the live performance.</figcaption></figure>
@@ -639,14 +680,14 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <img src="Vibrasling%20Cover.png" alt="Vibrasling virtual reality scene with a slingshot-shaped musical interface in an immersive environment.">
           </figure>
           <div class="project-body">
-            <p>A group project created with Justin Mason. Vibrasling is a VR virtual interactive music environment that turns two controllers and an elastic connection into a spatial instrument. Stretching, aiming, releasing, movement, and collision control pitch, panning, volume, particle synthesis, layered sound events, and haptic feedback.</p>
+            <p>A group project created with Justin Mason. Vibrasling is a VR virtual interactive music environment that turns two controllers and an elastic connection into a spatial instrument. Stretching, aiming, releasing, movement, and collision control pitch, panning, volume, granular synthesizer parameters, layered sound events, and haptic feedback.</p>
             <p class="contribution"><strong>My contribution</strong>Sound design in Logic Pro, granular synthesizer development in Pure Data, interactive sound mapping, and implementation of the controller-based instrument and haptic feedback in Unity.</p>
             <div class="project-links"><a href="https://youtu.be/S8NiOdbasYA">Watch demo<span class="sr-only"> — Vibrasling demonstration</span></a><a href="Report%20Assignment%204%20PAT%20543.pdf">Read report (PDF)<span class="sr-only"> — Vibrasling PDF</span></a></div>
           </div>
         </div>
         <details class="documentation">
           <summary>Documentation (3 images)</summary>
-          <div class="project-gallery three-up" aria-label="Vibrasling project documentation">
+          <div class="project-gallery gallery-count-3" aria-label="Vibrasling project documentation">
           <figure><img src="Vibrasling%201.png" alt="First-person virtual-reality view of Earth with two controller representations forming the Vibrasling interface."><figcaption>Vibrasling interface inside the immersive virtual environment.</figcaption></figure>
           <figure><img src="Vibrasling%202.png" alt="Close view of two black VR controllers physically connected by a blue elastic band to create the slingshot interaction."><figcaption>Two VR controllers connected by an elastic band.</figcaption></figure>
           <figure><img src="Vibrasling%203.png" alt="A user wearing a VR headset tests Vibrasling with two controllers in front of a widescreen monitor displaying the virtual environment."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure>
@@ -672,7 +713,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
         </div>
         <details class="documentation">
           <summary>Documentation (3 images)</summary>
-          <div class="project-gallery three-up" aria-label="The Dew Waker project documentation">
+          <div class="project-gallery gallery-count-3" aria-label="The Dew Waker project documentation">
           <figure>
             <img src="The%20Dew%20Waker%201.jpeg" alt="Abstract frame from The Dew Waker with an icy blue textured field surrounding a magenta panel and a blurred purple form." aria-describedby="dew-image-1-description">
             <figcaption>Cold blue and violet textures surrounding a layered central frame.</figcaption>
