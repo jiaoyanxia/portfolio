@@ -434,6 +434,13 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
     grid-row:auto;width:100%;height:auto;max-height:none;object-fit:contain
   }
 }
+
+@media (min-width:700px) and (max-width:1099px){
+  #vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:699px){
+  #vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:1fr}
+}
 </style>
 <!-- deployment refresh -->
 </head>
