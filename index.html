@@ -458,6 +458,12 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
     max-height:240px;
   }
 }
+
+.research-contributions{margin-top:2rem;max-width:65ch}
+.research-contributions h3{font-size:1.2rem;margin:0 0 1rem}
+.research-contributions p{margin:.75rem 0;line-height:1.65}
+.research-contributions strong{display:block;margin-bottom:.25rem;font-weight:600}
+.presentation-list a{font-weight:500}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -486,8 +492,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
       <p class="hero-intro">I work across interactive sound, music technology, accessibility, and human-computer interaction.</p>
     </div>
     <figure class="hero-portrait">
-      <img src="IMG_4102%203.JPG" alt="Yixuan Jin in profile, speaking into a microphone during an installation performance." aria-describedby="hero-portrait-description">
-      <p class="sr-only" id="hero-portrait-description">Yixuan Jin is shown from the side, facing and speaking closely into a microphone. The photograph documents one of her earlier installation works, in which her voice and physical presence formed part of the interaction between the performer, the sensing system, and the resulting audiovisual experience.</p>
+      <img src="IMG_4102%203.JPG" alt="Yixuan Jin standing inside an earlier sound interaction installation.">
     </figure>
   </section>
 
@@ -502,11 +507,17 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
         <h3 id="presentations-heading">Selected presentations</h3>
         <div class="about-presentations">
           <ul class="presentation-list" aria-labelledby="presentations-heading">
-            <li><span>NIME</span><span>2025</span></li>
-            <li><span>ICMC</span><span>2024, 2025</span></li>
+            <li><span>NIME</span><span><a href="https://doi.org/10.5281/zenodo.17802618">2025</a></span></li>
+            <li><span>ICMC</span><span><a href="ICMC2024_Program_Book.pdf">2024<span class="sr-only"> program book PDF</span></a>, <a href="https://icmc2025.sites.northeastern.edu/online-listening-room/530-yixuan-jin/">2025</a></span></li>
             <li><span>MUSICACOUSTICA</span><span>2024</span></li>
             <li><span>NYCEMF</span><span>2024</span></li>
           </ul>
+          <section class="research-contributions" aria-labelledby="research-contributions-heading">
+            <h3 id="research-contributions-heading">Research Contributions</h3>
+            <p>Sagesser, M. Z. (2025). Scenes of Computational Transcoding – or How Technology Listens to a Fish Farm: Developing a Creative Media Installation for a Museum through the Computational Reinterpretation of Audio Data from a Periphery in South China. <cite>CUBIC Journal</cite>, 8, 153–172.</p>
+            <p><strong>My contribution</strong>Computational audio analysis and orchestration using IRCAM’s Orchidea; production of Figures 6 and 7. Credited in both figure captions and the acknowledgements.</p>
+            <p><a href="https://doi.org/10.31182/cubic.2025.8.86">View publication</a></p>
+          </section>
         </div>
       </div>
     </div>
@@ -630,7 +641,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <img src="Moodlog%20Cover.JPG" alt="Performer standing before layered blue and purple projections during the Moodlog audiovisual performance.">
           </figure>
           <div class="project-body">
-            <p>Moodlog is an interactive audiovisual dance performance. Its interface, PrintWave, uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia. The work was presented at ICMC 2025.</p>
+            <p>Moodlog was developed as my undergraduate final-year project. It is an interactive audiovisual dance performance whose PrintWave interface uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia. The work was presented at ICMC 2025.</p>
             <div class="project-links"><a href="https://youtu.be/vVib0MDfKUs">Watch performance<span class="sr-only"> — Moodlog at ICMC 2025</span></a></div>
           </div>
         </div>
@@ -806,7 +817,8 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
     link.target = '_blank';
     link.rel = 'noopener';
     link.textContent = 'View full-size image';
-    const description = image.getAttribute('alt') || ('project image ' + (index + 1));
+    const caption = figure.querySelector('figcaption');
+    const description = caption ? caption.textContent.trim() : ('project image ' + (index + 1));
     link.setAttribute('aria-label', 'View full-size image: ' + description);
     figure.appendChild(link);
   });
