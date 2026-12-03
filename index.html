@@ -441,6 +441,14 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
 @media (max-width:699px){
   #vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:1fr}
 }
+
+/* TAMIE presents two equal documentation images rather than a project cover. */
+#tamie-project.no-cover .project-header{
+  grid-template-columns:1fr;
+  grid-template-areas:"heading" "body";
+}
+#tamie-project.no-cover .project-heading,
+#tamie-project.no-cover .project-body{max-width:65ch}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -530,7 +538,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
 
     <div class="project-list">
       
-      <article class="project" id="tamie-project" aria-labelledby="tamie-title">
+      <article class="project no-cover" id="tamie-project" aria-labelledby="tamie-title">
         <div class="project-header">
           <div class="project-heading">
             <h3 id="tamie-title">TAMIE</h3>
@@ -538,9 +546,6 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <p class="project-meta">2025–present</p>
             <p class="project-keywords">Accessibility · Co-design · Tangible interaction</p>
           </div>
-          <figure class="project-cover">
-            <img src="TAMIE1.jpg" alt="Close view of the TAMIE Reactable prototype with physical objects carrying fiducial markers used to track position and movement.">
-          </figure>
           <div class="project-body">
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
             <p class="contribution"><strong>My contribution</strong>Co-design, tangible interaction, prototyping, and user research.</p>
@@ -550,8 +555,13 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
           </div>
         </div>
         <details class="documentation">
-          <summary>Documentation (1 image)</summary>
-          <div class="project-gallery gallery-count-1" aria-label="TAMIE project documentation">
+          <summary>Documentation (2 images)</summary>
+          <div class="project-gallery gallery-count-2" aria-label="TAMIE project documentation">
+          <figure>
+            <img class="fit-contain" src="TAMIE1.jpg" alt="TAMIE Reactable tabletop interface with tangible objects carrying fiducial markers for position and movement tracking." aria-describedby="tamie-reactable-description">
+            <figcaption>Reactable interface with fiducial-marker objects for tangible music interaction.</figcaption>
+            <p class="sr-only" id="tamie-reactable-description">A tabletop Reactable interface displays tracked visual elements beneath several physical objects. Each object carries a fiducial marker that allows the system to identify its position, orientation, and movement, supporting tangible control of musical parameters.</p>
+          </figure>
           <figure>
             <img class="fit-contain" src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
             <figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption>
