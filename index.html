@@ -459,11 +459,11 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
   }
 }
 
-.research-contributions{margin-top:2rem;max-width:65ch}
-.research-contributions h3{font-size:1.2rem;margin:0 0 1rem}
-.research-contributions p{margin:.75rem 0;line-height:1.65}
-.research-contributions strong{display:block;margin-bottom:.25rem;font-weight:600}
 .presentation-list a{font-weight:500}
+
+.citation-block{margin-top:1.5rem;max-width:65ch}
+.citation-block h4{margin:0 0 .5rem;font-size:1.1rem;font-weight:600}
+.citation-block p{margin:0;line-height:1.65;color:var(--muted)}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -512,12 +512,6 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <li><span>MUSICACOUSTICA</span><span>2024</span></li>
             <li><span>NYCEMF</span><span>2024</span></li>
           </ul>
-          <section class="research-contributions" aria-labelledby="research-contributions-heading">
-            <h3 id="research-contributions-heading">Research Contributions</h3>
-            <p>Sagesser, M. Z. (2025). Scenes of Computational Transcoding – or How Technology Listens to a Fish Farm: Developing a Creative Media Installation for a Museum through the Computational Reinterpretation of Audio Data from a Periphery in South China. <cite>CUBIC Journal</cite>, 8, 153–172.</p>
-            <p><strong>My contribution</strong>Computational audio analysis and orchestration using IRCAM’s Orchidea; production of Figures 6 and 7. Credited in both figure captions and the acknowledgements.</p>
-            <p><a href="https://doi.org/10.31182/cubic.2025.8.86">View publication</a></p>
-          </section>
         </div>
       </div>
     </div>
@@ -568,7 +562,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
           </div>
           <div class="project-body">
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
-            <p class="contribution"><strong>My contribution</strong>Co-design, tangible interaction, prototyping, and user research.</p>
+            <p class="contribution"><strong>My contribution</strong>Sound design, co-design, tangible interaction, prototyping, and user research.</p>
             <div class="project-links">
               <a href="https://tamie-umich.github.io/">TAMIE Website</a>
             </div>
@@ -579,7 +573,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
           <figure>
             <img class="fit-contain" src="TAMIE1.jpg" alt="TAMIE Reactable tabletop interface with tangible objects carrying fiducial markers for position and movement tracking." aria-describedby="tamie-reactable-description">
             <figcaption>Reactable interface with fiducial-marker objects for tangible music interaction.</figcaption>
-            <p class="sr-only" id="tamie-reactable-description">A tabletop Reactable interface displays tracked visual elements beneath several physical objects. Each object carries a fiducial marker that allows the system to identify its position, orientation, and movement, supporting tangible control of musical parameters.</p>
+            <p hidden id="tamie-reactable-description">A tabletop Reactable interface displays tracked visual elements beneath several physical objects. Each object carries a fiducial marker that allows the system to identify its position, orientation, and movement, supporting tangible control of musical parameters.</p>
           </figure>
           <figure>
             <img class="fit-contain" src="TAMIE3.png" alt="A tangible cube using smartphone IMU data; turning it onto different faces triggers different soundscapes, while balancing it on a corner blends the soundscapes of the three adjacent faces.">
@@ -641,7 +635,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <img src="Moodlog%20Cover.JPG" alt="Performer standing before layered blue and purple projections during the Moodlog audiovisual performance.">
           </figure>
           <div class="project-body">
-            <p>Moodlog was developed as my undergraduate final-year project. It is an interactive audiovisual dance performance whose PrintWave interface uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia. The work was presented at ICMC 2025.</p>
+            <p>Moodlog was developed as my undergraduate final-year project. It is an interactive audiovisual dance performance whose PrintWave interface uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia. The work was presented at <a href="https://icmc2025.sites.northeastern.edu/online-listening-room/530-yixuan-jin/">ICMC 2025</a>.</p>
             <div class="project-links"><a href="https://youtu.be/vVib0MDfKUs">Watch performance<span class="sr-only"> — Moodlog at ICMC 2025</span></a></div>
           </div>
         </div>
@@ -690,7 +684,11 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <img src="https://img.youtube.com/vi/0yrE0bUkvy0/maxresdefault.jpg" alt="Echoes of Nature's Heritage performance with a performer surrounded by green projected patterns.">
           </figure>
           <div class="project-body">
-            <p>An interactive audiovisual stage work inspired by orthodontic treatment and the relationship between natural growth, mechanical intervention, and ecological balance. ToothChain is the custom data-driven musical instrument built for the performance. The work was presented at NIME 2025 and MUSICACOUSTICA-HANGZHOU 2024.</p>
+            <p>An interactive audiovisual stage work inspired by orthodontic treatment and the relationship between natural growth, mechanical intervention, and ecological balance. ToothChain is the custom data-driven musical instrument built for the performance. The work was presented at <a href="https://doi.org/10.5281/zenodo.17802618">NIME 2025</a> and MUSICACOUSTICA-HANGZHOU 2024.</p>
+            <div class="citation-block" aria-labelledby="echoes-citation-heading">
+              <h4 id="echoes-citation-heading">Citation</h4>
+              <p>Yixuan Jin. 2025. Echoes of Nature’s Heritage – Composed for a Custom-Made Data-Driven Instrument. <cite>Proceedings of the International Conference on New Interfaces for Musical Expression</cite>. DOI: <a href="https://doi.org/10.5281/zenodo.17802618">10.5281/zenodo.17802618</a> <a href="https://nime.org/proceedings/2025/nime2025_music_12.pdf" aria-label="Download Echoes of Nature’s Heritage NIME 2025 paper PDF">[PDF]</a></p>
+            </div>
             <div class="project-links"><a href="https://youtu.be/0yrE0bUkvy0">Watch performance<span class="sr-only"> — Echoes of Nature’s Heritage</span></a></div>
           </div>
         </div>
@@ -744,7 +742,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
             <img class="fit-contain" src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
           </figure>
           <div class="project-body">
-            <p><em>The Dew Waker</em> is a fixed-media audiovisual composition created with TouchDesigner. Cold purple and blue tones gradually darken as the work evokes falling temperatures and an increasingly oppressive atmosphere. GRM Tools distort marimba samples, while frame-by-frame motion, split screens, and changing color fields translate the sound’s detail and transformation into image. The work was presented at NYCEMF 2024 and ICMC 2024.</p>
+            <p><em>The Dew Waker</em> is a fixed-media audiovisual composition created with TouchDesigner. Cold purple and blue tones gradually darken as the work evokes falling temperatures and an increasingly oppressive atmosphere. GRM Tools distort marimba samples, while frame-by-frame motion, split screens, and changing color fields translate the sound’s detail and transformation into image. The work was presented at NYCEMF 2024 and <a href="ICMC2024_Program_Book.pdf" aria-label="ICMC 2024 program book PDF">ICMC 2024</a>.</p>
             <div class="project-links"><a href="https://youtu.be/e_6EW7n9FVw">Watch audiovisual work<span class="sr-only"> — The Dew Waker</span></a></div>
           </div>
         </div>
@@ -754,13 +752,13 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
           <figure>
             <img src="The%20Dew%20Waker%201.jpeg" alt="Abstract frame from The Dew Waker with an icy blue textured field surrounding a magenta panel and a blurred purple form." aria-describedby="dew-image-1-description">
             <figcaption>Cold blue and violet textures surrounding a layered central frame.</figcaption>
-            <p class="sr-only" id="dew-image-1-description">An abstract audiovisual still dominated by cold blue, violet, and magenta. A rectangular panel sits at the center of an icy, textured blue field. Inside the panel, a blurred dark-purple form stretches horizontally above a red-magenta lower area, suggesting organic material altered by temperature and motion.</p>
+            <p hidden id="dew-image-1-description">An abstract audiovisual still dominated by cold blue, violet, and magenta. A rectangular panel sits at the center of an icy, textured blue field. Inside the panel, a blurred dark-purple form stretches horizontally above a red-magenta lower area, suggesting organic material altered by temperature and motion.</p>
           </figure>
           <figure><img src="2A1F9451%4047C30B24.CF738566.jpg" alt="Curved display installation showing violet, blue, and cyan imagery from The Dew Waker in a gallery interior."><figcaption>The Dew Waker presented on a curved architectural display.</figcaption></figure>
           <figure>
             <img src="The%20Dew%20Waker%203.jpeg" alt="Electric-blue abstract forms emerging from a black background in The Dew Waker." aria-describedby="dew-image-3-description">
             <figcaption>Fragmented electric-blue forms against a darkening background.</figcaption>
-            <p class="sr-only" id="dew-image-3-description">An abstract still with a nearly black background and a large saturated blue form at the center. Cyan and white highlights reveal several smaller distorted shapes within the mass, while rough vertical textures rise behind it. The fragmented forms evoke active creatures gradually being absorbed into a colder, darker environment.</p>
+            <p hidden id="dew-image-3-description">An abstract still with a nearly black background and a large saturated blue form at the center. Cyan and white highlights reveal several smaller distorted shapes within the mass, while rough vertical textures rise behind it. The fragmented forms evoke active creatures gradually being absorbed into a colder, darker environment.</p>
           </figure>
         </div>
         </details>
@@ -817,9 +815,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
     link.target = '_blank';
     link.rel = 'noopener';
     link.textContent = 'View full-size image';
-    const caption = figure.querySelector('figcaption');
-    const description = caption ? caption.textContent.trim() : ('project image ' + (index + 1));
-    link.setAttribute('aria-label', 'View full-size image: ' + description);
+    link.removeAttribute('aria-label');
     figure.appendChild(link);
   });
 })();
