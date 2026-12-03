@@ -74,8 +74,8 @@ h3{font-size:clamp(1.75rem,3vw,2rem);margin-bottom:1rem}
 .project-body>p:not(.project-meta){font-size:1.0625rem;line-height:1.65}
 .contribution{max-width:65ch;padding-left:1rem;border-left:3px solid var(--accent)}
 .contribution strong{display:block;margin-bottom:.25rem}
-.project-links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
-.project-links a{font-weight:700}
+.project-links{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
+.project-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 .documentation{margin-top:2rem}
 .documentation > summary{display:inline-block;min-height:2.75rem;padding:.6rem 0;color:var(--accent);font-weight:700;cursor:pointer}
 .documentation > summary::marker{color:var(--accent)}
@@ -479,7 +479,7 @@ main:focus{outline:none}
 .project-links a:first-child:focus-visible{outline-color:#171717}
 .pipa-card{grid-template-areas:"image heading" "image content";align-items:start}
 .pipa-heading{grid-area:heading;align-self:end}
-.pipa-heading h2{margin:0 0 1rem;color:#282d55;font-size:2.25rem}
+.pipa-heading h3{margin:0 0 1rem;color:#282d55;font-size:2.25rem}
 .pipa-heading .pipa-kicker{margin:0 0 .5rem}
 .pipa-image{grid-area:image}.pipa-content{grid-area:content}.soundcloud-fallback{margin:.5rem 0}
 @media(min-width:901px){
@@ -554,7 +554,28 @@ main:focus{outline:none}
   </section>
 
 
-    <section class="section" id="work" aria-labelledby="work-heading">
+  <section class="section pipa-section" aria-labelledby="pipa-heading">
+    <div class="pipa-card">
+      <div class="pipa-heading">
+        <p class="pipa-kicker">Musical roots</p>
+        <h3 id="pipa-heading">Pipa</h3>
+      </div>
+      <figure class="pipa-image">
+        <img src="Pipa.JPG" alt="Close view of Yixuan Jin's hand playing the pipa, with fingers pressing the raised frets and strings.">
+      </figure>
+      <div class="pipa-content">
+        <p>I have played the pipa for over fifteen years. My musical practice continues to shape how I think about sound, touch, and interaction.</p>
+        <div class="audio-embed">
+          <p><strong>The Heroic Little Sisters on the Grassland</strong><br><span>Performed by Yixuan Jin, Pipa solo, 5:46</span></p>
+          <iframe title="SoundCloud audio player for The Heroic Little Sisters on the Grassland, performed by Yixuan Jin" height="166" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fyixuan-jin-889907200%2Fthe-heroic-little-sisters-on-the-grassland-pipa-concerto&color=%23494c80&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&refresh=20261202"></iframe>
+          <p class="soundcloud-fallback"><a href="https://soundcloud.com/yixuan-jin-889907200/the-heroic-little-sisters-on-the-grassland-pipa-concerto">Listen on SoundCloud<span class="sr-only"> — The Heroic Little Sisters on the Grassland (opens SoundCloud)</span></a></p>
+          <details class="music-description"><summary>About the music</summary><p>A virtuosic pipa performance combining rapid plucking, tremolo, articulated attacks, and contrasting lyrical passages. The bright, percussive timbre and changing textures evoke movement, tension, and resilience.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-heading">
     <p class="eyebrow">2024–2026, 7 projects</p>
     <div class="section-title-row"><h2 id="work-heading">Selected Work</h2><span class="string-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
     <p class="work-intro">Exploring accessibility, human-computer interaction, and music technology.</p>
@@ -799,27 +820,6 @@ main:focus{outline:none}
         </details>
         <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
-    </div>
-  </section>
-
-<section class="section pipa-section" aria-labelledby="pipa-heading">
-    <div class="pipa-card">
-      <div class="pipa-heading">
-        <p class="pipa-kicker">Musical roots</p>
-        <h2 id="pipa-heading">Pipa</h2>
-      </div>
-      <figure class="pipa-image">
-        <img src="Pipa.JPG" alt="Close view of Yixuan Jin's hand playing the pipa, with fingers pressing the raised frets and strings.">
-      </figure>
-      <div class="pipa-content">
-        <p>I have played the pipa for over fifteen years. My musical practice continues to shape how I think about sound, touch, and interaction.</p>
-        <div class="audio-embed">
-          <p><strong>The Heroic Little Sisters on the Grassland</strong><br><span>Performed by Yixuan Jin, Pipa solo, 5:46</span></p>
-          <iframe title="SoundCloud audio player for The Heroic Little Sisters on the Grassland, performed by Yixuan Jin" height="166" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fyixuan-jin-889907200%2Fthe-heroic-little-sisters-on-the-grassland-pipa-concerto&color=%23494c80&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&refresh=20261202"></iframe>
-          <p class="soundcloud-fallback"><a href="https://soundcloud.com/yixuan-jin-889907200/the-heroic-little-sisters-on-the-grassland-pipa-concerto">Listen on SoundCloud<span class="sr-only"> — The Heroic Little Sisters on the Grassland (opens SoundCloud)</span></a></p>
-          <details class="music-description"><summary>About the music</summary><p>A virtuosic pipa performance combining rapid plucking, tremolo, articulated attacks, and contrasting lyrical passages. The bright, percussive timbre and changing textures evoke movement, tension, and resilience.</p></details>
-        </div>
-      </div>
     </div>
   </section>
 
