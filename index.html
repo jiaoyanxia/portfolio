@@ -7,7 +7,7 @@
 <title>Yixuan Jin — Creative Technologist and HCI Researcher</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg stroke='%23282d55' stroke-width='4'%3E%3Cpath d='M16 9v46'/%3E%3Cpath d='M27 9v46'/%3E%3Cpath d='M38 9v46'/%3E%3Cpath d='M49 9v46'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{--ink:#171717;--paper:#fafaf8;--soft:#f0f0f4;--muted:#555;--line:#d6d6d6;--accent:#494c80;--max:1200px}
@@ -247,6 +247,40 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
  .project-topline{align-items:flex-start;flex-direction:column;gap:.35rem}
 }
 
+
+/* Unified typography and visual hierarchy */
+:root{--ink:#171717;--body-text:#333333;--muted:#595959;--accent:#454b75;--font-body:"Inter",Arial,sans-serif}
+html{font-size:100%}
+body{font-family:var(--font-body);font-size:1.0625rem;font-weight:400;line-height:1.65;color:var(--body-text)}
+h1,h2,h3,h4,.brand,.primary-nav a,.eyebrow,.project-meta,.project-index-number,.project-topline{font-family:var(--font-body);letter-spacing:0;text-transform:none}
+h1,h2,h3,h4{color:var(--ink);line-height:1.2;font-weight:600}
+h1,.hero h1{font-size:clamp(3rem,6vw,4.5rem);font-weight:600;letter-spacing:0;line-height:1.2}
+h2{font-size:2rem;font-weight:600;letter-spacing:0;line-height:1.2}
+h3,.project-heading h3{font-size:1.625rem;font-weight:600;letter-spacing:0;line-height:1.2}
+h4{font-weight:600;line-height:1.2}
+p,li,figcaption{color:var(--body-text)}
+.eyebrow,.project-meta,.presentation-list,.project-index-number,.pipa-kicker{color:var(--muted);font-size:.9375rem;font-weight:400;letter-spacing:0;text-transform:none}
+.brand,.primary-nav a,.project-index strong{font-weight:500}
+a,.project-links a,.figure-links a,.contact-links a,.full-size-link{color:var(--accent);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+.project-keywords{color:var(--accent);font-size:.9375rem;font-weight:400}
+.about-card{padding:0;border:0;border-radius:0}
+.string-mark,.section-title-row>.string-mark{display:none}
+.project-topline{display:none}
+.project-heading>.project-meta{display:block;margin:.45rem 0 .35rem}
+.project-heading h3{margin:0}
+.project-keywords{margin:.25rem 0 0}
+.project{border-bottom:0;padding-top:3.5rem;padding-bottom:3.5rem}
+.project+.project{border-top:1px solid #e2e2e2}
+.project-header{row-gap:1rem}
+.section{border-bottom:1px solid #e2e2e2}
+.hero{border-bottom:0}
+.project-index{border-top:0}
+.project-index a{border-bottom:1px solid #e2e2e2}
+.site-header,.site-footer{border-color:#e2e2e2}
+.back-to-work{font-weight:400;color:var(--accent)}
+.contact-links{font-weight:500}
+@media(max-width:800px){h2{font-size:1.875rem}h3,.project-heading h3{font-size:1.5rem}.hero h1{font-size:clamp(3rem,15vw,4rem)}}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -339,11 +373,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
     <div class="project-list">
       
       <article class="project" id="tamie-project" aria-labelledby="tamie-title">
-        <div class="project-topline"><span>01 / 07</span><span>2025–present</span></div>
         <div class="project-header">
           <div class="project-heading">
-            <p class="project-meta">Accessible music · Tangible interaction · 2025–present</p>
             <h3 id="tamie-title">TAMIE / Trainable Accessible Musical Instruments</h3>
+            <p class="project-meta">2025–present</p>
             <p class="project-keywords">Accessibility · Co-design · Tangible interaction</p>
           </div>
           <figure class="project-cover">
@@ -375,10 +408,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
       </article>
 
       <article class="project" id="audio-maze-project" aria-labelledby="audio-maze-title">
-        <div class="project-topline"><span>02 / 07</span><span>2025–2026 · PAT 551 / PAT 515</span></div>
         <div class="project-header">
           <div class="project-heading">
             <h3 id="audio-maze-title">Audio Maze</h3>
+            <p class="project-meta">2025–2026 · PAT 551 / PAT 515</p>
             <p class="project-keywords">Nonvisual navigation · Spatial audio · Accessibility</p>
           </div>
           <figure class="project-cover audio-maze-cover">
@@ -409,11 +442,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
       </article>
 
       <article class="project" id="moodlog-project" aria-labelledby="moodlog-title">
-        <div class="project-topline"><span>03 / 07</span><span>2024 · ICMC 2025</span></div>
         <div class="project-header">
           <div class="project-heading">
-            <p class="project-meta">Interactive audiovisual dance performance · 2024</p>
             <h3 id="moodlog-title">Moodlog</h3>
+            <p class="project-meta">2024 · ICMC 2025</p>
             <p class="project-keywords">Accessible expression · Embodied interaction · Music</p>
           </div>
           <figure class="project-cover">
@@ -437,11 +469,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
       </article>
 
       <article class="project" id="echostrike-project" aria-labelledby="echostrike-title">
-        <div class="project-topline"><span>04 / 07</span><span>2026 · PAT/SI 515</span></div>
         <div class="project-header">
           <div class="project-heading">
-            <p class="project-meta">PAT/SI 515 Motion Capture for Interaction Design · 2026</p>
             <h3 id="echostrike-title">EchoStrike: Spatial Audio Motion Game</h3>
+            <p class="project-meta">2026 · PAT/SI 515</p>
             <p class="project-keywords">Nonvisual interaction · Motion capture · Spatial audio</p>
           </div>
           <figure class="project-cover">
@@ -460,11 +491,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
       </article>
 
       <article class="project" id="echoes-project" aria-labelledby="echoes-title">
-        <div class="project-topline"><span>05 / 07</span><span>2024–2025 · NIME 2025 / MUSICACOUSTICA 2024</span></div>
         <div class="project-header">
           <div class="project-heading">
-            <p class="project-meta">Interactive audiovisual performance · 2024–2025</p>
             <h3 id="echoes-title">Echoes of Nature’s Heritage</h3>
+            <p class="project-meta">2024–2025 · NIME 2025 / MUSICACOUSTICA 2024</p>
             <p class="project-keywords">Musical interfaces · Embodied interaction · Performance</p>
           </div>
           <figure class="project-cover">
@@ -488,11 +518,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
       </article>
 
       <article class="project" id="vibrasling-project" aria-labelledby="vibrasling-title">
-        <div class="project-topline"><span>06 / 07</span><span>2026 · PAT 543</span></div>
         <div class="project-header">
           <div class="project-heading">
-            <p class="project-meta">PAT 543 Immersive Media · 2026</p>
             <h3 id="vibrasling-title">Vibrasling</h3>
+            <p class="project-meta">2026 · PAT 543</p>
             <p class="project-keywords">Virtual reality · Multisensory interaction · Sound</p>
           </div>
           <figure class="project-cover">
@@ -516,11 +545,10 @@ h1,h2,h3,h4,.brand,.primary-nav a{font-family:var(--font-display)}
       </article>
 
       <article class="project" id="dew-project" aria-labelledby="dew-title">
-        <div class="project-topline"><span>07 / 07</span><span>2024 · NYCEMF / ICMC 2024</span></div>
         <div class="project-header">
           <div class="project-heading">
-            <p class="project-meta">Fixed media audiovisual composition · 2024</p>
             <h3 id="dew-title">The Dew Waker</h3>
+            <p class="project-meta">2024 · NYCEMF / ICMC 2024</p>
             <p class="project-keywords">Computer music · Audiovisual composition</p>
           </div>
           <figure class="project-cover">
