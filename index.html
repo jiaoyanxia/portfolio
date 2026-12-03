@@ -449,6 +449,15 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
 }
 #tamie-project.no-cover .project-heading,
 #tamie-project.no-cover .project-body{max-width:65ch}
+
+@media (min-width:700px){
+  #tamie-project .project-gallery figure{grid-template-rows:240px auto auto}
+  #tamie-project .project-gallery figure>img,
+  #tamie-project .project-gallery figure>img.fit-contain{
+    height:240px;
+    max-height:240px;
+  }
+}
 </style>
 <!-- deployment refresh -->
 </head>
@@ -790,7 +799,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
 
   document.querySelectorAll('.project-gallery figure').forEach((figure, index) => {
     const image = figure.querySelector('img');
-    if (!image) return;
+    if (!image || figure.closest('#tamie-project')) return;
     const link = document.createElement('a');
     link.className = 'full-size-link';
     link.href = image.getAttribute('src');
