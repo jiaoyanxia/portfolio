@@ -5,12 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Yixuan Jin's portfolio of accessible music technology, interactive sound, and human-computer interaction projects.">
 <title>Yixuan Jin — Creative Technologist and HCI Researcher</title>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PQF2N34N"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PQF2N34N');
 </script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yixuan Jin — Creative Technologist and HCI Researcher">
+<meta property="og:description" content="Accessible music technology, interactive sound, and human-computer interaction projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -479,7 +483,7 @@ main:focus{outline:none}
 .project-links a:first-child:focus-visible{outline-color:#171717}
 .pipa-card{grid-template-areas:"image heading" "image content";align-items:start}
 .pipa-heading{grid-area:heading;align-self:end}
-.pipa-heading h3{margin:0 0 1rem;color:#282d55;font-size:2.25rem}
+.pipa-heading h2{margin:0 0 1rem;color:#171717;font-size:2.25rem}
 .pipa-heading .pipa-kicker{margin:0 0 .5rem}
 .pipa-image{grid-area:image}.pipa-content{grid-area:content}.soundcloud-fallback{margin:.5rem 0}
 @media(min-width:901px){
@@ -499,6 +503,12 @@ main:focus{outline:none}
 .project-gallery .gallery-item>.image-description,.project-gallery .gallery-item>.figure-links,.project-gallery .gallery-item>.full-size-link{align-self:start}
 @media(min-width:801px){#tamie-project .project-gallery .gallery-item{grid-template-rows:240px auto auto auto}}
 @media(max-width:700px){.project-gallery .gallery-item{grid-template-rows:auto auto auto auto}.project-gallery .gallery-item>figure>img{width:100%;height:auto;max-height:none;object-fit:contain}}
+
+@media(min-width:901px){
+ #vibrasling-project .project-gallery.gallery-count-3>.gallery-item{grid-template-rows:260px auto auto auto}
+ #vibrasling-project .project-gallery.gallery-count-3>.gallery-item>figure>img{width:100%;height:260px;max-height:260px;object-fit:contain;object-position:center}
+}
+@media(forced-colors:active){.project-links a:first-child{border:2px solid LinkText}}
 
 </style>
 <!-- deployment refresh -->
@@ -558,16 +568,16 @@ main:focus{outline:none}
     <div class="pipa-card">
       <div class="pipa-heading">
         <p class="pipa-kicker">Musical roots</p>
-        <h3 id="pipa-heading">Pipa</h3>
+        <h2 id="pipa-heading">Pipa</h2>
       </div>
       <figure class="pipa-image">
-        <img src="Pipa.JPG" alt="Close view of Yixuan Jin's hand playing the pipa, with fingers pressing the raised frets and strings.">
+        <img loading="lazy" decoding="async" src="Pipa.JPG" alt="Close view of Yixuan Jin's hand playing the pipa, with fingers pressing the raised frets and strings.">
       </figure>
       <div class="pipa-content">
         <p>I have played the pipa for over fifteen years. My musical practice continues to shape how I think about sound, touch, and interaction.</p>
         <div class="audio-embed">
           <p><strong>The Heroic Little Sisters on the Grassland</strong><br><span>Performed by Yixuan Jin, Pipa solo, 5:46</span></p>
-          <iframe title="SoundCloud audio player for The Heroic Little Sisters on the Grassland, performed by Yixuan Jin" height="166" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fyixuan-jin-889907200%2Fthe-heroic-little-sisters-on-the-grassland-pipa-concerto&color=%23494c80&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&refresh=20261202"></iframe>
+          <iframe title="SoundCloud audio player for The Heroic Little Sisters on the Grassland, performed by Yixuan Jin" height="166" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fyixuan-jin-889907200%2Fthe-heroic-little-sisters-on-the-grassland-pipa-concerto&color=%23494c80&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&refresh=20261202"></iframe>
           <p class="soundcloud-fallback"><a href="https://soundcloud.com/yixuan-jin-889907200/the-heroic-little-sisters-on-the-grassland-pipa-concerto">Listen on SoundCloud<span class="sr-only"> — The Heroic Little Sisters on the Grassland (opens SoundCloud)</span></a></p>
           <details class="music-description"><summary>About the music</summary><p>Inspired by the real-life story of two young Inner Mongolian sisters protecting their flock during a severe blizzard, the piece draws on Inner Mongolian folk melodies. Rapid plucking, tremolo, articulated attacks, and lyrical passages create contrasting movement, tension, and resilience.</p></details>
         </div>
@@ -577,16 +587,16 @@ main:focus{outline:none}
 
   <section class="section" id="work" aria-labelledby="work-heading">
     <p class="eyebrow">2024–2026, 7 projects</p>
-    <div class="section-title-row"><h2 id="work-heading">Selected Work</h2><span class="string-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+    <div class="section-title-row"><h2 id="work-heading">Selected work</h2><span class="string-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
     <p class="work-intro">Exploring accessibility, human-computer interaction, and music technology.</p>
     <nav class="project-index compact-index" aria-label="Selected Work index">
-      <a href="#tamie-project"><span class="project-index-number" aria-hidden="true">01</span><span><strong>TAMIE</strong><span>Train instruments to respond to your movement</span></span></a>
-      <a href="#audio-maze-project"><span class="project-index-number" aria-hidden="true">02</span><span><strong>Audio Maze</strong><span>A maze you navigate entirely by sound</span></span></a>
-      <a href="#moodlog-project"><span class="project-index-number" aria-hidden="true">03</span><span><strong>Moodlog</strong><span>Audiovisual performance for emotional expression with aphasia</span></span></a>
-      <a href="#echostrike-project"><span class="project-index-number" aria-hidden="true">04</span><span><strong>EchoStrike</strong><span>Audio-only motion-capture game</span></span></a>
-      <a href="#echoes-project"><span class="project-index-number" aria-hidden="true">05</span><span><strong>Echoes of Nature’s Heritage</strong><span>Stage work with a custom data-driven instrument</span></span></a>
-      <a href="#vibrasling-project"><span class="project-index-number" aria-hidden="true">06</span><span><strong>Vibrasling</strong><span>Virtual reality slingshot instrument</span></span></a>
-      <a href="#dew-project"><span class="project-index-number" aria-hidden="true">07</span><span><strong>The Dew Waker</strong><span>Fixed-media audiovisual composition</span></span></a>
+      <a href="#tamie-project"><span class="project-index-number" aria-hidden="true">01</span><span><strong>TAMIE</strong><span class="sr-only">: </span><span>Train instruments to respond to your movement</span></span></a>
+      <a href="#audio-maze-project"><span class="project-index-number" aria-hidden="true">02</span><span><strong>Audio Maze</strong><span class="sr-only">: </span><span>A maze you navigate entirely by sound</span></span></a>
+      <a href="#moodlog-project"><span class="project-index-number" aria-hidden="true">03</span><span><strong>Moodlog</strong><span class="sr-only">: </span><span>Audiovisual performance for emotional expression with aphasia</span></span></a>
+      <a href="#echostrike-project"><span class="project-index-number" aria-hidden="true">04</span><span><strong>EchoStrike</strong><span class="sr-only">: </span><span>Audio-only motion-capture game</span></span></a>
+      <a href="#echoes-project"><span class="project-index-number" aria-hidden="true">05</span><span><strong>Echoes of Nature’s Heritage</strong><span class="sr-only">: </span><span>Stage work with a custom data-driven instrument</span></span></a>
+      <a href="#vibrasling-project"><span class="project-index-number" aria-hidden="true">06</span><span><strong>Vibrasling</strong><span class="sr-only">: </span><span>Virtual reality slingshot instrument</span></span></a>
+      <a href="#dew-project"><span class="project-index-number" aria-hidden="true">07</span><span><strong>The Dew Waker</strong><span class="sr-only">: </span><span>Fixed-media audiovisual composition</span></span></a>
     </nav>
 
     <div class="project-list">
@@ -606,13 +616,16 @@ main:focus{outline:none}
             </div>
             <div class="project-links">
               <a href="https://tamie-umich.github.io/">TAMIE Website</a>
+              <a href="https://arts.umich.edu/feast">FEAST</a>
+              <a href="https://www.youtube.com/watch?v=u_oP1QUGjHc">Watch demo<span class="sr-only"> — IMU-controlled cube demonstration</span></a>
+              <a href="Yixuan%27s%20report%20for%20Assignment%202.pdf">Read report (PDF)<span class="sr-only"> — IMU-controlled cube PDF</span></a>
             </div>
           </div>
         </div>
         <div class="documentation tamie-documentation" role="group" aria-label="TAMIE project documentation">
           <div class="project-gallery gallery-count-2">
           <div class="gallery-item"><figure>
-            <img class="fit-contain" src="TAMIE1.jpg" alt="Tabletop interface with several marked physical objects placed on its surface.">
+            <img loading="lazy" decoding="async" class="fit-contain" src="TAMIE1.jpg" alt="Tabletop interface with several marked physical objects placed on its surface.">
             <figcaption>Reactable interface with fiducial-marker objects for tangible music interaction.</figcaption>
             
           </figure><details class="image-description">
@@ -620,14 +633,11 @@ main:focus{outline:none}
               <p>A tabletop Reactable interface displays tracked visual elements beneath several physical objects. Each object carries a fiducial marker that allows the system to identify its position, orientation, and movement, supporting tangible control of musical parameters.</p>
             </details></div>
           <div class="gallery-item"><figure>
-            <img class="fit-contain" src="TAMIE3.png" alt="Cube-shaped tangible interface using smartphone inertial measurement data.">
-            <figcaption>IMU-controlled cube for selecting and blending soundscapes.</figcaption>
+            <img loading="lazy" decoding="async" class="fit-contain" src="TAMIE3.png" alt="Cube-shaped tangible interface using smartphone inertial measurement data.">
+            <figcaption>IMU-controlled cube: resting on a face selects one soundscape; balancing on a corner blends the three adjoining soundscapes.</figcaption>
             
             
-          </figure><details class="image-description"><summary>Detailed image description<span class="sr-only"> — TAMIE Cube</span></summary><p>A cube-shaped tangible interface uses orientation data from a smartphone inertial measurement unit. Resting the cube on a face selects that face’s soundscape. Balancing it on a corner blends the soundscapes assigned to the three adjoining faces.</p></details><div class="figure-links">
-              <a href="https://www.youtube.com/watch?v=u_oP1QUGjHc">Watch demo<span class="sr-only"> — IMU-controlled cube demonstration</span></a>
-              <a href="Yixuan%27s%20report%20for%20Assignment%202.pdf">Read report (PDF)<span class="sr-only"> — IMU-controlled cube PDF</span></a>
-            </div></div>
+          </figure><details class="image-description"><summary>Detailed image description<span class="sr-only"> — TAMIE Cube</span></summary><p>A cube-shaped tangible interface is shown as the physical controller for the soundscape system. Its six faces and edges make its orientation legible as it is turned or balanced.</p></details></div>
         </div>
         </div>
         <a class="back-to-work" href="#work">Back to selected work</a>
@@ -641,7 +651,7 @@ main:focus{outline:none}
             <p class="project-keywords">Nonvisual navigation, Spatial audio, Accessibility</p>
           </div>
           <figure class="project-cover audio-maze-cover">
-            <img class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
+            <img loading="lazy" decoding="async" class="fit-contain" src="Audio%20Maze.png" alt="Black-and-white cover artwork for Audio Maze showing geometric paths and sound-wave forms arranged like a maze.">
           </figure>
           <div class="project-body">
             <p class="audio-maze-overview">Audio Maze explores nonvisual navigation through spatial audio and haptic feedback across an Arduino prototype and a mobile app.</p>
@@ -677,7 +687,7 @@ main:focus{outline:none}
             <p class="project-keywords">Accessible expression, Embodied interaction, Music</p>
           </div>
           <figure class="project-cover">
-            <img src="Moodlog%20Cover.JPG" alt="Performer standing before layered blue and purple projections during the Moodlog audiovisual performance.">
+            <img loading="lazy" decoding="async" src="Moodlog%20Cover.JPG" alt="Performer standing before layered blue and purple projections during the Moodlog audiovisual performance.">
           </figure>
           <div class="project-body">
             <p>Moodlog was developed as my undergraduate final-year project. It is an interactive audiovisual dance performance whose PrintWave interface uses fingerprint data, Nintendo Ring-Con and Joy-Con movement, sound, visual response, and body language to support emotional expression for people with aphasia. The work was presented at <a href="https://icmc2025.sites.northeastern.edu/online-listening-room/530-yixuan-jin/">ICMC 2025</a>.</p>
@@ -687,10 +697,10 @@ main:focus{outline:none}
         <details class="documentation">
           <summary>Documentation (4 images)<span class="sr-only"> — Moodlog</span></summary>
           <div class="project-gallery gallery-count-4" role="group" aria-label="Moodlog project documentation">
-          <figure><img src="Moodlog1.jpg" alt="Wide view of the Moodlog stage with blue and purple projected visuals and the performer at a computer station."><figcaption>Stage presentation and projected visual system.</figcaption></figure>
-          <figure><img src="Moodlog2.jpg" alt="Performer interacting with wearable and handheld components during the Moodlog performance."><figcaption>Embodied interaction during the performance.</figcaption></figure>
-          <figure><img src="Moodlog3.jpg" alt="Performer interacting with the Ring-Con controller during the Moodlog performance."><figcaption>Performer interacting with the Ring-Con controller during Moodlog.</figcaption></figure>
-          <figure><img src="Moodlog4.JPG" alt="Performer framed by vivid blue and purple audiovisual projections during Moodlog."><figcaption>Live audiovisual response in performance.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="Moodlog1.jpg" alt="Wide view of the Moodlog stage with blue and purple projected visuals and the performer at a computer station."><figcaption>Stage presentation and projected visual system.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="Moodlog2.jpg" alt="Performer interacting with wearable and handheld components during the Moodlog performance."><figcaption>Embodied interaction during the performance.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="Moodlog3.jpg" alt="Performer interacting with the Ring-Con controller during the Moodlog performance."><figcaption>Performer interacting with the Ring-Con controller during Moodlog.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="Moodlog4.JPG" alt="Performer framed by vivid blue and purple audiovisual projections during Moodlog."><figcaption>Live audiovisual response in performance.</figcaption></figure>
         </div>
         </details>
         <a class="back-to-work" href="#work">Back to selected work</a>
@@ -704,12 +714,12 @@ main:focus{outline:none}
             <p class="project-keywords">Nonvisual interaction, Motion capture, Spatial audio</p>
           </div>
           <div class="project-cover project-cover-group">
-            <figure><img src="EchoStrike%20.png" alt="Player holding a tracked stick in a Qualisys motion-capture room surrounded by loudspeakers."></figure>
+            <figure><img loading="lazy" decoding="async" src="EchoStrike%20.png" alt="Player holding a tracked stick in a Qualisys motion-capture room surrounded by loudspeakers."></figure>
             <details class="image-description"><summary>Detailed image description<span class="sr-only"> — EchoStrike motion-capture setup</span></summary><p>A player stands in a Qualisys motion-capture room holding a stick fitted with reflective tracking markers. Loudspeakers positioned around the room form the multichannel spatial-audio environment used to communicate the direction and distance of virtual threats.</p></details>
           </div>
           <div class="project-body">
             <p>A group project created with Bruce Li and Jingle Chen. EchoStrike is an audio-only game in which body-tracked controllers act as weapons. Motion and spatial audio communicate the direction and distance of threats, attacks, defenses, and interaction outcomes.</p>
-            <div class="contribution"><strong>My contribution</strong><ul><li>Sound design in Logic Pro and Max/MSP</li><li>Interactive sound engine using ICST Ambisonics, fifth-order higher-order Ambisonics, and 36-channel routing</li><li>Low-latency audio over Dante</li><li>Qualisys calibration and rigid-body models</li><li>Audio sections of the project report</li></ul></div>
+            <div class="contribution"><strong>My contribution</strong><ul><li>Sound design in Logic Pro and Max/MSP</li><li>Interactive sound engine using ICST Ambisonics (fifth-order) and 36-channel routing</li><li>Low-latency audio over Dante</li><li>Qualisys calibration and rigid-body models</li><li>Audio sections of the project report</li></ul></div>
             <div class="project-links">
               <a href="https://youtu.be/Fww3unasZ4U?si=suzvtCp42Mac88o7">Watch demo<span class="sr-only"> — EchoStrike demonstration</span></a>
               <a href="Report_EchoStrike.pdf">Read report (PDF)<span class="sr-only"> — EchoStrike PDF</span></a>
@@ -727,7 +737,7 @@ main:focus{outline:none}
             <p class="project-keywords">Musical interfaces, Embodied interaction, Performance</p>
           </div>
           <figure class="project-cover">
-            <img src="IMG_4172%202.jpg" alt="Echoes of Nature's Heritage performance with a performer surrounded by green projected patterns.">
+            <img loading="lazy" decoding="async" src="1BC5B7D7-49C6-4036-B35B-69788FE3F7B6%202.JPG" alt="Wide stage view with a performer at an electronic workstation beneath a large green and white projected composition.">
           </figure>
           <div class="project-body">
             <p>An interactive audiovisual stage work inspired by orthodontic treatment and the relationship between natural growth, mechanical intervention, and ecological balance. ToothChain is the custom data-driven musical instrument built for the performance. The work was presented at <a href="https://doi.org/10.5281/zenodo.17802618">NIME 2025</a> and MUSICACOUSTICA-HANGZHOU 2024.</p>
@@ -739,12 +749,11 @@ main:focus{outline:none}
           </div>
         </div>
         <details class="documentation">
-          <summary>Documentation (4 images)<span class="sr-only"> — Echoes of Nature’s Heritage</span></summary>
-          <div class="project-gallery gallery-count-4" role="group" aria-label="Echoes of Nature's Heritage project documentation">
-          <figure><img class="fit-contain" src="IMG_6801%204.JPG" alt="Performer wearing the ToothChain interface around the mouth, with sensor modules, chains, and wires."><figcaption>Performer wearing the ToothChain musical interface.</figcaption></figure>
-          <figure><img src="IMG_4172%202.jpg" alt="Performance in front of a large green projection of organic textures and tracking boxes."><figcaption>Live performance with responsive green projection.</figcaption></figure>
-          <figure><img src="1BC5B7D7-49C6-4036-B35B-69788FE3F7B6%202.JPG" alt="Wide stage view with a performer at an electronic workstation beneath a large green and white projected composition."><figcaption>Projected visual environment during the live performance.</figcaption></figure>
-          <div class="gallery-item"><figure><img src="E9DA5E0B-EA1D-4FCB-B218-6CFD0F10EFC6.JPG" alt="ToothChain prototype with sensor modules, chains, wires, a breadboard, and an Arduino."><figcaption>ToothChain prototype and connected electronics.</figcaption></figure><details class="image-description"><summary>Detailed image description<span class="sr-only"> — ToothChain prototype</span></summary><p>Transparent sensor modules form a curved wearable structure connected by metal chains. Colored wires lead from the modules to a breadboard and Arduino, showing the physical relationship between the mouth-worn interface and its electronics.</p></details></div>
+          <summary>Documentation (3 images)<span class="sr-only"> — Echoes of Nature’s Heritage</span></summary>
+          <div class="project-gallery gallery-count-3" role="group" aria-label="Echoes of Nature's Heritage project documentation">
+          <figure><img loading="lazy" decoding="async" class="fit-contain" src="IMG_6801%204.JPG" alt="Performer wearing the ToothChain interface around the mouth, with sensor modules, chains, and wires."><figcaption>Performer wearing the ToothChain musical interface.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="IMG_4172%202.jpg" alt="Performance in front of a large green projection of organic textures and tracking boxes."><figcaption>Live performance with responsive green projection.</figcaption></figure>
+          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="E9DA5E0B-EA1D-4FCB-B218-6CFD0F10EFC6.JPG" alt="ToothChain prototype with sensor modules, chains, wires, a breadboard, and an Arduino."><figcaption>ToothChain prototype and connected electronics.</figcaption></figure><details class="image-description"><summary>Detailed image description<span class="sr-only"> — ToothChain prototype</span></summary><p>Transparent sensor modules form a curved wearable structure connected by metal chains. Colored wires lead from the modules to a breadboard and Arduino, showing the physical relationship between the mouth-worn interface and its electronics.</p></details></div>
         </div>
         </details>
         <a class="back-to-work" href="#work">Back to selected work</a>
@@ -758,7 +767,7 @@ main:focus{outline:none}
             <p class="project-keywords">Virtual reality, Multisensory interaction, Sound</p>
           </div>
           <figure class="project-cover">
-            <img src="Vibrasling%20Cover.png" alt="Vibrasling virtual reality scene with a slingshot-shaped musical interface in an immersive environment.">
+            <img loading="lazy" decoding="async" src="Vibrasling%20Cover.png" alt="Vibrasling virtual reality scene with a slingshot-shaped musical interface in an immersive environment.">
           </figure>
           <div class="project-body">
             <p>A group project created with Justin Mason. Vibrasling is a VR virtual interactive music environment that turns two controllers and an elastic connection into a spatial instrument. Stretching, aiming, releasing, movement, and collision control pitch, panning, volume, granular synthesizer parameters, layered sound events, and haptic feedback.</p>
@@ -769,9 +778,9 @@ main:focus{outline:none}
         <details class="documentation">
           <summary>Documentation (3 images)<span class="sr-only"> — Vibrasling</span></summary>
           <div class="project-gallery gallery-count-3" role="group" aria-label="Vibrasling project documentation">
-          <figure><img src="Vibrasling%201.png" alt="First-person virtual-reality view of Earth with two controller representations forming the Vibrasling interface."><figcaption>Vibrasling interface inside the immersive virtual environment.</figcaption></figure>
-          <div class="gallery-item"><figure><img src="Vibrasling%202.png" alt="Two black virtual-reality controllers connected by a blue elastic band."><figcaption>Two VR controllers connected by an elastic band.</figcaption></figure><details class="image-description"><summary>Detailed image description<span class="sr-only"> — Vibrasling controllers</span></summary><p>Two handheld virtual-reality controllers are physically joined by a blue elastic band. The band spans the controller grips and creates the tension-based slingshot gesture used to shape sound and trigger haptic feedback.</p></details></div>
-          <figure><img src="Vibrasling%203.png" alt="User in a VR headset testing Vibrasling in front of a monitor showing the virtual scene."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure>
+          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="Vibrasling%201.png" alt="First-person virtual-reality view of Earth with two controller representations forming the Vibrasling interface."><figcaption>Vibrasling interface inside the immersive virtual environment.</figcaption></figure></div>
+          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="Vibrasling%202.png" alt="Two black VR controllers joined by a blue elastic band."><figcaption>The elastic band creates the stretch-and-release slingshot gesture.</figcaption></figure></div>
+          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="Vibrasling%203.png" alt="User in a VR headset holding two controllers in front of a monitor."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure></div>
         </div>
         </details>
         <a class="back-to-work" href="#work">Back to selected work</a>
@@ -785,7 +794,7 @@ main:focus{outline:none}
             <p class="project-keywords">Computer music, Audiovisual composition</p>
           </div>
           <figure class="project-cover">
-            <img class="fit-contain" src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
+            <img loading="lazy" decoding="async" class="fit-contain" src="The%20Dew%20Waker-%E5%B0%81%E9%9D%A2.jpg" alt="Red and violet abstract frame from The Dew Waker with layered rectangular projections.">
           </figure>
           <div class="project-body">
             <p><em>The Dew Waker</em> is a fixed-media audiovisual composition created with TouchDesigner. Cold purple and blue tones gradually darken as the work evokes falling temperatures and an increasingly oppressive atmosphere. GRM Tools distort marimba samples, while frame-by-frame motion, split screens, and changing color fields translate the sound’s detail and transformation into image. The work was presented at NYCEMF 2024 and <a href="ICMC2024_Program_Book.pdf" aria-label="ICMC 2024 program book PDF">ICMC 2024</a>.</p>
@@ -796,16 +805,16 @@ main:focus{outline:none}
           <summary>Documentation (3 images)<span class="sr-only"> — The Dew Waker</span></summary>
           <div class="project-gallery gallery-count-3" role="group" aria-label="The Dew Waker project documentation">
           <div class="gallery-item"><figure>
-            <img src="The%20Dew%20Waker%201.jpeg" alt="Icy blue textured field surrounding a magenta panel and a blurred purple form.">
+            <img loading="lazy" decoding="async" src="The%20Dew%20Waker%201.jpeg" alt="Icy blue textured field surrounding a magenta panel and a blurred purple form.">
             <figcaption>Cold blue and violet textures surrounding a layered central frame.</figcaption>
             
           </figure><details class="image-description">
               <summary>Detailed image description<span class="sr-only"> — The Dew Waker blue and magenta frame</span></summary>
               <p>An abstract audiovisual still dominated by cold blue, violet, and magenta. A rectangular panel sits at the center of an icy, textured blue field. Inside the panel, a blurred dark-purple form stretches horizontally above a red-magenta lower area, suggesting organic material altered by temperature and motion.</p>
             </details></div>
-          <figure><img src="2A1F9451%4047C30B24.CF738566.jpg" alt="Curved display installation showing violet, blue, and cyan imagery from The Dew Waker in a gallery interior."><figcaption>The Dew Waker presented on a curved architectural display.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="2A1F9451%4047C30B24.CF738566.jpg" alt="Curved display installation showing violet, blue, and cyan imagery from The Dew Waker in a gallery interior."><figcaption>The Dew Waker presented on a curved architectural display.</figcaption></figure>
           <div class="gallery-item"><figure>
-            <img src="The%20Dew%20Waker%203.jpeg" alt="Electric-blue abstract forms emerging from a black background.">
+            <img loading="lazy" decoding="async" src="The%20Dew%20Waker%203.jpeg" alt="Electric-blue abstract forms emerging from a black background.">
             <figcaption>Fragmented electric-blue forms against a darkening background.</figcaption>
             
           </figure><details class="image-description">
@@ -821,8 +830,7 @@ main:focus{outline:none}
 
   <section class="section contact" id="contact" aria-labelledby="contact-heading">
     <div>
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-heading">Get in touch</h2>
+            <h2 id="contact-heading">Get in touch</h2>
       <div class="contact-links">
         <a href="mailto:jyixuan@umich.edu">jyixuan@umich.edu</a>
         <a href="mailto:JinYiixuan@gmail.com">JinYiixuan@gmail.com</a>
@@ -868,7 +876,14 @@ main:focus{outline:none}
     link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'View full-size image';
     const names={'Moodlog1.jpg':'Moodlog stage performance','Moodlog2.jpg':'Moodlog embodied interaction','Moodlog3.jpg':'Moodlog Ring-Con interaction','Moodlog4.JPG':'Moodlog audiovisual response','IMG_6801%204.JPG':'ToothChain performer','IMG_4172%202.jpg':'Echoes live performance','1BC5B7D7-49C6-4036-B35B-69788FE3F7B6%202.JPG':'Echoes projected stage','E9DA5E0B-EA1D-4FCB-B218-6CFD0F10EFC6.JPG':'ToothChain prototype','Vibrasling%201.png':'Vibrasling virtual environment','Vibrasling%202.png':'Vibrasling controllers','Vibrasling%203.png':'Vibrasling user test','The%20Dew%20Waker%201.jpeg':'The Dew Waker blue and magenta frame','2A1F9451%4047C30B24.CF738566.jpg':'The Dew Waker gallery display','The%20Dew%20Waker%203.jpeg':'The Dew Waker electric-blue frame'};
     link.setAttribute('aria-label','View full-size image — '+(names[image.getAttribute('src')]||'project image')+' (opens in a new tab)');
-    (figure.closest('.gallery-item') || figure).appendChild(link);
+    let item = figure.closest('.gallery-item');
+    if (!item) {
+      item = document.createElement('div');
+      item.className = 'gallery-item';
+      figure.replaceWith(item);
+      item.appendChild(figure);
+    }
+    item.appendChild(link);
   });
 })();
 </script>
