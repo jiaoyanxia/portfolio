@@ -494,6 +494,7 @@ main:focus{outline:none}
 .gallery-equal-height>.gallery-item>figure>figcaption{
   grid-row:2;
   align-self:start;
+  min-height:7rem;
   padding:.75rem 0 0;
 }
 .gallery-equal-height>.gallery-item>.full-size-link{
@@ -509,6 +510,9 @@ main:focus{outline:none}
     flex:none;
     align-self:auto;
     grid-template-rows:auto auto auto;
+  }
+  .gallery-equal-height>.gallery-item>figure>figcaption{
+    min-height:0;
   }
 }
 
