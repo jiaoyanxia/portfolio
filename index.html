@@ -474,7 +474,7 @@ main:focus{outline:none}
   flex:var(--ar) 1 0;
   min-width:0;
   display:grid;
-  grid-template-rows:auto minmax(3.3em,auto) auto;
+  grid-template-rows:max-content 9rem max-content;
   grid-row:span 3;
   align-self:stretch;
   align-content:stretch;
@@ -494,7 +494,7 @@ main:focus{outline:none}
 .gallery-equal-height>.gallery-item>figure>figcaption{
   grid-row:2;
   align-self:start;
-  min-height:8rem;
+  min-height:9rem;
   padding:.75rem 0 0;
 }
 .gallery-equal-height>.gallery-item>.full-size-link{
