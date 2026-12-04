@@ -476,7 +476,8 @@ main:focus{outline:none}
   display:grid;
   grid-template-rows:auto minmax(3.3em,auto) auto;
   grid-row:span 3;
-  align-content:start;
+  align-self:stretch;
+  align-content:stretch;
 }
 .gallery-equal-height>.gallery-item>figure{
   display:grid;
@@ -510,6 +511,7 @@ main:focus{outline:none}
   .gallery-equal-height>.gallery-item{
     width:100%;
     flex:none;
+    align-self:auto;
     grid-template-rows:auto auto auto;
   }
 }
