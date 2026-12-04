@@ -342,7 +342,7 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
  .documentation,.back-to-work{margin-left:0}
 }
 
-/* Aligned documentation galleries */
+/* Documentation galleries */
 @media(min-width:901px){
   .project-gallery figure{min-width:0}
   .project-gallery figure>img,
@@ -359,33 +359,12 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
     object-fit:contain;
     object-position:center;
   }
-  #vibrasling-project .project-gallery{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-  #vibrasling-project .project-gallery figure:first-child{
-    grid-column:1 / -1;
-  }
-  #vibrasling-project .project-gallery figure:first-child>img{
-    width:100%;
-    height:auto;
-    max-height:none;
-    object-fit:contain;
-  }
-  #vibrasling-project .project-gallery figure:nth-child(2)>img,
-  #vibrasling-project .project-gallery figure:nth-child(3)>img{
-    height:320px;
-    object-fit:cover;
-  }
 }
 @media(max-width:900px){
   .project-gallery,
-  .project-gallery.three-up,
-  #vibrasling-project .project-gallery{grid-template-columns:1fr}
-  #vibrasling-project .project-gallery figure:first-child{grid-column:auto}
+  .project-gallery.three-up{grid-template-columns:1fr}
   .project-gallery figure>img,
-  .project-gallery figure>img.fit-contain,
-  #vibrasling-project .project-gallery figure:nth-child(2)>img,
-  #vibrasling-project .project-gallery figure:nth-child(3)>img{
+  .project-gallery figure>img.fit-contain{
     width:100%;
     height:auto;
     max-height:none;
@@ -399,22 +378,17 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
 .project-gallery{width:100%;padding-top:1.5rem;gap:1.5rem;align-items:start}
 .project-gallery.gallery-count-1{grid-template-columns:minmax(0,1fr)}
 .project-gallery.gallery-count-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.project-gallery.gallery-count-3,
-#vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-gallery.gallery-count-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .project-gallery.gallery-count-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .project-gallery figure{display:grid;grid-template-rows:200px auto auto;align-content:start;min-width:0;margin:0}
 .project-gallery figure>img,
-.project-gallery figure>img.fit-contain,
-#vibrasling-project .project-gallery figure:first-child>img,
-#vibrasling-project .project-gallery figure:nth-child(2)>img,
-#vibrasling-project .project-gallery figure:nth-child(3)>img{
+.project-gallery figure>img.fit-contain{
   grid-row:1;display:block;width:100%;height:200px;max-height:200px;
   object-fit:contain;object-position:center;margin:0
 }
 .project-gallery figcaption{grid-row:2;align-self:start;padding:.75rem 0 0;text-align:left}
 .project-gallery .figure-links,
 .project-gallery .full-size-link{align-self:start}
-#vibrasling-project .project-gallery figure:first-child{grid-column:auto}
 @media(min-width:700px) and (max-width:1099px){
   .project-gallery.gallery-count-3,
   .project-gallery.gallery-count-4{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -427,19 +401,9 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
   .project-gallery.gallery-count-4{grid-template-columns:1fr}
   .project-gallery figure{grid-template-rows:auto auto auto}
   .project-gallery figure>img,
-  .project-gallery figure>img.fit-contain,
-  #vibrasling-project .project-gallery figure:first-child>img,
-  #vibrasling-project .project-gallery figure:nth-child(2)>img,
-  #vibrasling-project .project-gallery figure:nth-child(3)>img{
+  .project-gallery figure>img.fit-contain{
     grid-row:auto;width:100%;height:auto;max-height:none;object-fit:contain
   }
-}
-
-@media (min-width:700px) and (max-width:1099px){
-  #vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media (max-width:699px){
-  #vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:1fr}
 }
 
 /* TAMIE presents two equal documentation images rather than a project cover. */
@@ -486,11 +450,6 @@ main:focus{outline:none}
 .pipa-heading h2{margin:0 0 1rem;color:#171717;font-size:2.25rem}
 .pipa-heading .pipa-kicker{margin:0 0 .5rem}
 .pipa-image{grid-area:image}.pipa-content{grid-area:content}.soundcloud-fallback{margin:.5rem 0}
-@media(min-width:901px){
- #vibrasling-project .project-gallery.gallery-count-3{grid-template-columns:repeat(3,minmax(0,1fr))}
- #vibrasling-project .project-gallery figure{grid-template-rows:220px auto auto auto}
- #vibrasling-project .project-gallery figure>img,#vibrasling-project .project-gallery figure>img.fit-contain{width:100%;height:220px;max-height:220px;object-fit:contain;object-position:center}
-}
 @media(max-width:800px){.pipa-card{grid-template-columns:1fr;grid-template-areas:"heading" "image" "content"}.pipa-heading{align-self:auto}}
 
 
@@ -504,10 +463,57 @@ main:focus{outline:none}
 @media(min-width:801px){#tamie-project .project-gallery .gallery-item{grid-template-rows:240px auto auto auto}}
 @media(max-width:700px){.project-gallery .gallery-item{grid-template-rows:auto auto auto auto}.project-gallery .gallery-item>figure>img{width:100%;height:auto;max-height:none;object-fit:contain}}
 
-@media(min-width:901px){
- #vibrasling-project .project-gallery.gallery-count-3>.gallery-item{grid-template-rows:260px auto auto auto}
- #vibrasling-project .project-gallery.gallery-count-3>.gallery-item>figure>img{width:100%;height:260px;max-height:260px;object-fit:contain;object-position:center}
+
+/* Equal visible image heights for the Vibrasling documentation gallery. */
+.gallery-equal-height{
+  display:flex;
+  gap:1.5rem;
+  align-items:flex-start;
 }
+.gallery-equal-height>.gallery-item{
+  flex:var(--ar) 1 0;
+  min-width:0;
+  display:grid;
+  grid-template-rows:auto minmax(3.3em,auto) auto;
+  grid-row:span 3;
+  align-content:start;
+}
+.gallery-equal-height>.gallery-item>figure{
+  display:grid;
+  grid-row:1 / span 2;
+  grid-template-rows:subgrid;
+  min-width:0;
+  margin:0;
+}
+.gallery-equal-height>.gallery-item>figure>img{
+  grid-row:1;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:fill;
+  margin:0;
+}
+.gallery-equal-height>.gallery-item>figure>figcaption{
+  grid-row:2;
+  align-self:start;
+  padding:.75rem 0 0;
+}
+.gallery-equal-height>.gallery-item>.full-size-link{
+  grid-row:3;
+  align-self:start;
+}
+@media(max-width:699px){
+  .gallery-equal-height{
+    flex-direction:column;
+  }
+  .gallery-equal-height>.gallery-item{
+    width:100%;
+    flex:none;
+    grid-template-rows:auto auto auto;
+  }
+}
+
 @media(forced-colors:active){.project-links a:first-child{border:2px solid LinkText}}
 
 </style>
@@ -777,10 +783,10 @@ main:focus{outline:none}
         </div>
         <details class="documentation">
           <summary>Documentation (3 images)<span class="sr-only"> — Vibrasling</span></summary>
-          <div class="project-gallery gallery-count-3" role="group" aria-label="Vibrasling project documentation">
-          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="Vibrasling%201.png" alt="First-person virtual-reality view of Earth with two controller representations forming the Vibrasling interface."><figcaption>Vibrasling interface inside the immersive virtual environment.</figcaption></figure></div>
-          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="Vibrasling%202.png" alt="Two black VR controllers joined by a blue elastic band."><figcaption>The elastic band creates the stretch-and-release slingshot gesture.</figcaption></figure></div>
-          <div class="gallery-item"><figure><img loading="lazy" decoding="async" src="Vibrasling%203.png" alt="User in a VR headset holding two controllers in front of a monitor."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure></div>
+          <div class="project-gallery gallery-count-3 gallery-equal-height" role="group" aria-label="Vibrasling project documentation">
+          <div class="gallery-item" style="--ar:2.8131868132"><figure><img loading="lazy" decoding="async" src="Vibrasling%201.png" width="2048" height="728" alt="First-person virtual-reality view of Earth with two controller representations forming the Vibrasling interface."><figcaption>Vibrasling interface inside the immersive virtual environment.</figcaption></figure></div>
+          <div class="gallery-item" style="--ar:0.8759765625"><figure><img loading="lazy" decoding="async" src="Vibrasling%202.png" width="1794" height="2048" alt="Two black VR controllers joined by a blue elastic band."><figcaption>The elastic band creates the stretch-and-release slingshot gesture.</figcaption></figure></div>
+          <div class="gallery-item" style="--ar:1.3333333333"><figure><img loading="lazy" decoding="async" src="Vibrasling%203.png" width="2048" height="1536" alt="User in a VR headset holding two controllers in front of a monitor."><figcaption>User testing Vibrasling in virtual reality.</figcaption></figure></div>
         </div>
         </details>
         <a class="back-to-work" href="#work">Back to selected work</a>
