@@ -406,20 +406,33 @@ main,.header-inner,.footer-inner,.accessibility-wrap{max-width:1200px}
   }
 }
 
-/* TAMIE presents two equal documentation images rather than a project cover. */
-#tamie-project.no-cover .project-header{
-  grid-template-columns:1fr;
-  grid-template-areas:"heading" "body";
+#tamie-project .project-cover{
+  aspect-ratio:auto;
+  height:auto;
+  overflow:visible;
+  background:transparent;
+  border-radius:.5rem;
 }
-#tamie-project.no-cover .project-heading,
-#tamie-project.no-cover .project-body{max-width:65ch}
-
+#tamie-project .project-cover img{
+  width:100%;
+  height:auto;
+  max-height:none;
+  aspect-ratio:auto;
+  object-fit:contain;
+  border-radius:.5rem;
+}
 @media (min-width:700px){
-  #tamie-project .project-gallery figure{grid-template-rows:240px auto auto}
-  #tamie-project .project-gallery figure>img,
-  #tamie-project .project-gallery figure>img.fit-contain{
+  #tamie-project .project-gallery .gallery-item{
+    grid-template-rows:240px auto auto auto;
+  }
+  #tamie-project .project-gallery .gallery-item>figure>img,
+  #tamie-project .project-gallery .gallery-item>figure>img.fit-contain{
+    width:100%;
     height:240px;
     max-height:240px;
+    object-fit:contain;
+    background:var(--soft);
+    border-radius:.5rem;
   }
 }
 
@@ -609,14 +622,17 @@ main:focus{outline:none}
 
     <div class="project-list">
       
-      <article class="project no-cover" id="tamie-project" aria-labelledby="tamie-title">
+      <article class="project" id="tamie-project" aria-labelledby="tamie-title">
         <div class="project-header">
           <div class="project-heading">
             <h3 id="tamie-title">TAMIE</h3>
-            <p class="project-subtitle">Trainable Accessible Musical Instruments</p>
+            <p class="project-subtitle">Trainable Accessible Musical Instruments &amp; Environments</p>
             <p class="project-meta">2025–present</p>
             <p class="project-keywords">Accessibility, Co-design, Tangible interaction</p>
           </div>
+          <figure class="project-cover">
+            <img loading="lazy" decoding="async" src="TAMIE%20Cover.png" alt="TAMIE promotional poster: Trainable Accessible Musical Instruments and Environments. University of Michigan Arts Engine, UARTS Faculty Engineering/Arts Student Teams (FEAST), School of Information, and School of Music, Theater, and Dance.">
+          </figure>
           <div class="project-body">
             <p>TAMIE is building a platform where people train digital musical instruments to respond to the way they move. The project combines sensing hardware, musical synthesis, an open mapping layer, and machine learning so players can define how their gestures become sound.</p>
             <div class="contribution"><strong>My contribution</strong>
@@ -630,8 +646,9 @@ main:focus{outline:none}
             </div>
           </div>
         </div>
-        <div class="documentation tamie-documentation" role="group" aria-label="TAMIE project documentation">
-          <div class="project-gallery gallery-count-2">
+        <details class="documentation">
+          <summary>Documentation (2 images)<span class="sr-only"> — TAMIE</span></summary>
+          <div class="project-gallery gallery-count-2" role="group" aria-label="TAMIE project documentation">
           <div class="gallery-item"><figure>
             <img loading="lazy" decoding="async" class="fit-contain" src="TAMIE1.jpg" alt="Tabletop interface with several marked physical objects placed on its surface.">
             <figcaption>Reactable interface with fiducial-marker objects for tangible music interaction.</figcaption>
@@ -647,7 +664,7 @@ main:focus{outline:none}
             
           </figure><details class="image-description"><summary>Detailed image description<span class="sr-only"> — TAMIE Cube</span></summary><p>A cube-shaped tangible interface is shown as the physical controller for the soundscape system. Its six faces and edges make its orientation legible as it is turned or balanced.</p></details></div>
         </div>
-        </div>
+        </details>
         <a class="back-to-work" href="#work">Back to selected work</a>
       </article>
 
