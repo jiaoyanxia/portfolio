@@ -542,6 +542,14 @@ main:focus{outline:none}
 
 @media(forced-colors:active){.project-links a:first-child{border:2px solid LinkText}}
 
+
+/* Chance in the Loop cover */
+@media(min-width:801px){
+  .project-cover.chance-cover img{width:100%;height:260px;max-height:none;object-fit:cover;object-position:center}
+}
+@media(max-width:800px){
+  .project-cover.chance-cover img{width:100%;height:auto;max-height:none;object-fit:contain}
+}
 </style>
 <!-- deployment refresh -->
 <!-- Deployment refresh: 2026-12-07 -->
@@ -689,7 +697,7 @@ main:focus{outline:none}
             <p class="project-meta">2026, PAT 510 Graduate Seminar</p>
             <p class="project-keywords">Tangible interaction, Interactive music, Physical computing</p>
           </div>
-          <figure class="project-cover">
+          <figure class="project-cover chance-cover">
             <img loading="lazy" decoding="async" src="Dice%E2%80%98.png" width="1254" height="1254" alt="Black cover illustration with three marked dice above a curved row of sequencer steps and a musical note.">
           </figure>
           <div class="project-body">
